@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順｜LB AI Prompt side bar</title>
+<meta name="description" content="録音も文字起こしもなくても、会議のメモからAIで議事録は作れます。メモの取り方、AIへの頼み方、決定事項とToDoを分ける型、人が確かめる点を、悪い例と良い例でまとめました。">
+<link rel="canonical" href="https://aipromptbar.liquid-block.com/blog/meeting-minutes-from-notes-with-ai.html">
+<meta name="theme-color" content="#0b0711">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LB AI Prompt side bar">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順｜LB AI Prompt side bar">
+<meta property="og:description" content="録音も文字起こしもなくても、会議のメモからAIで議事録は作れます。メモの取り方、AIへの頼み方、決定事項とToDoを分ける型、人が確かめる点を、悪い例と良い例でまとめました。">
+<meta property="og:url" content="https://aipromptbar.liquid-block.com/blog/meeting-minutes-from-notes-with-ai.html">
+<meta property="og:image" content="https://aipromptbar.liquid-block.com/img/blog/meeting-minutes-from-notes-with-ai-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/logo256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../legal.css">
+<link rel="stylesheet" href="../blog.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順",
+ "description": "録音も文字起こしもなくても、会議のメモからAIで議事録は作れます。メモの取り方、AIへの頼み方、決定事項とToDoを分ける型、人が確かめる点を、悪い例と良い例でまとめました。",
+ "datePublished": "2026-11-28",
+ "dateModified": "2026-11-28",
+ "inLanguage": "ja",
+ "image": "https://aipromptbar.liquid-block.com/img/blog/meeting-minutes-from-notes-with-ai-og.jpg",
+ "mainEntityOfPage": "https://aipromptbar.liquid-block.com/blog/meeting-minutes-from-notes-with-ai.html",
+ "author": {
+  "@type": "Organization",
+  "name": "株式会社リキッドブロック（Liquid Block Inc.）",
+  "url": "https://www.liquid-block.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Liquid Block Inc.",
+  "url": "https://www.liquid-block.com",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aipromptbar.liquid-block.com/img/logo256.png"
+  }
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "LB AI Prompt side bar",
+  "url": "https://aipromptbar.liquid-block.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "LB AI Prompt side bar",
+   "item": "https://aipromptbar.liquid-block.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ブログ",
+   "item": "https://aipromptbar.liquid-block.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順",
+   "item": "https://aipromptbar.liquid-block.com/blog/meeting-minutes-from-notes-with-ai.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.8 4.2 13.4h6.1l-1.4 8.8 10.9-12.6h-6.3z"/></symbol></svg>
+<header class="site-header scrolled" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="LB AI Prompt side bar（トップへ）">
+      <img src="../img/logo256.png" width="36" height="36" alt="">
+      <span class="brand-name">AI Prompt <span>side bar</span></span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="../#how">使い方</a>
+      <a href="../#features">機能</a>
+      <a href="../#commands">コマンド</a>
+      <a href="../#privacy">プライバシー</a>
+      <a href="../#pricing">料金</a>
+      <a href="../#faq">FAQ</a>
+      <a href="./">ブログ</a>
+      <details class="lang-menu"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>JA</summary><div class="lang-list"><a href="../" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a></div></details>
+    </nav>
+    <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/eilgmkiljehjhpdienfpahaogneahmeh?hl=ja" target="_blank" rel="noopener" aria-label="Chromeに追加（Chrome ウェブストアが開きます）">Chromeに追加<small>無料</small></a>
+  </div>
+</header>
+
+<section class="post-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap legal-wrap">
+    <p class="eyebrow">ブログ</p>
+    <h1>会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順</h1>
+    <div class="post-meta">
+      <span class="post-tag">仕事術</span>
+      <span><time datetime="2026-11-28">2026年11月28日</time></span>
+      <span>読む時間：約8分</span>
+    </div>
+  </div>
+</section>
+
+<main class="legal article" id="content">
+<div class="wrap legal-wrap">
+<figure class="post-cover"><img src="../img/blog/meeting-minutes-from-notes-with-ai.webp" width="1344" height="756" alt="会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順のイメージ" fetchpriority="high"></figure>
+<p class="post-lead">議事録は、会議のあとに書くのが、いちばん面倒な仕事のひとつです。録音も文字起こしもなく、あるのは、<strong>走り書きのメモだけ</strong>。それでも、AIに頼めば、決定事項とToDoのある議事録に整えられます。この記事では、メモの取り方、AIへの頼み方、そして、<strong>AIが勝手に足した内容を見つける確認</strong>を紹介します。</p>
+<nav class="toc" aria-label="目次"><b>CONTENTS</b>
+<ol>
+<li><a href="#why">議事録に、必要なもの</a></li>
+<li><a href="#note">メモの取り方：後で整えやすい3つの印</a></li>
+<li><a href="#example">悪い例と、良い例</a></li>
+<li><a href="#tool">この手間を減らす道具</a></li>
+<li><a href="#form">決定事項とToDoを、分ける</a></li>
+<li><a href="#check">人が確かめる5つの点</a></li>
+<li><a href="#voice">録音がある会議のとき</a></li>
+<li><a href="#fail">よくある失敗と直し方</a></li>
+<li><a href="#next">次に読む</a></li>
+</ol></nav>
+<h2 id="why">議事録に、必要なもの</h2>
+<p>議事録は、会議の全部を、書き写すものではありません。読む人が必要なのは、次の4つです。</p>
+<ul>
+<li><strong>決まったこと</strong>（決定事項）</li>
+<li><strong>誰が、いつまでに、何をするか</strong>（ToDo）</li>
+<li><strong>決まらず、次に持ち越すこと</strong>（保留）</li>
+<li><strong>会議の目的と、日時・参加者</strong></li>
+</ul>
+<p>この4つが、あとから、すぐ探せる形になっていれば、議事録として、十分です。発言を、全部、書く必要はありません。</p>
+<h2 id="note">メモの取り方：後で整えやすい3つの印</h2>
+<p>メモは、雑で構いません。ただし、<strong>3つの印</strong>を、つけておくと、AIが整理しやすくなります。</p>
+<table>
+<tr><th>印</th><th>意味</th><th>メモの例</th></tr>
+<tr><td>◎</td><td>決まったこと</td><td>◎ 新しい料金表は、来月1日から</td></tr>
+<tr><td>→</td><td>やること（担当・期限）</td><td>→ Aさん、金曜までに最終版を共有</td></tr>
+<tr><td>？</td><td>決まらなかったこと・確認が必要なこと</td><td>？ 割引の条件は、次回</td></tr>
+</table>
+<p>印がなくても、AIは、整理します。ただし、印があると、<strong>決定事項と、雑談の区別</strong>が、はっきりします。会議中に、印をつける余裕がなければ、会議のあとの5分で、つけます。記憶が新しいうちに、です。</p>
+<p>参加者の名前は、<strong>役割</strong>で書いても構いません（「営業のAさん」「制作のBさん」）。社外の方の名前や、社名を、AIに入れたくないときは、「先方」「当社」と書き換えます。</p>
+<h2 id="example">悪い例と、良い例</h2>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例（メモを貼って、おまかせ）</div><pre>以下のメモから、議事録を作って。
+
+（メモを貼る）</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例（形と、禁止事項を指定）</div><pre>以下の会議メモを、議事録に整理してください。
+
+構成：
+1. 会議の目的
+2. 決定事項（◎の印の内容）
+3. ToDo（担当者／期限）の表
+4. 保留・次回に持ち越す事項（？の印の内容）
+5. 主な意見
+
+ルール：
+・メモに書かれていないことは、足さない
+・担当や期限が、メモにないToDoは、「未定」と書く
+・日付は、メモのとおりに書く。推測しない
+・分からない所は、最後に「確認したい点」として、箇条書きにする
+
+--- 会議メモ ---
+（メモを貼る）</pre></div><p>悪い例では、AIが、メモにない担当者や期限を、「それらしく」入れることがあります。議事録は、後から、「言った、言わない」の、よりどころになります。<strong>メモにない情報を足さない</strong>と、書いておくことが、大切です。</p>
+<h2 id="tool">この手間を減らす道具</h2>
+<p>LB AI Prompt side bar（Chrome拡張）には、議事録づくりのコマンドが、2つあります。</p>
+<ul>
+<li><strong>「万能・テキスト」タブの「議事録・ToDo抽出」</strong> <span class="post-tag" style="color:var(--rose);background:var(--paper-2);box-shadow:none;vertical-align:.15em">無料のおすすめ</span>（無料版で使えます）：議事録や、チャットの記録から、決定事項と、担当・期限つきのToDoを、表などの形で抜き出します。確定していない事項や、情報が足りない所は、推測せず、「記載なし」として分けます。</li>
+<li><strong>「ビジネス業務」タブの「会議メモから議事録を作る」</strong> <span class="post-tag" style="color:var(--rose);background:var(--paper-2);box-shadow:none;vertical-align:.15em">無料のおすすめ</span>（無料版で使えます）：走り書きのメモを、「会議の目的・決定事項・ToDo・保留・主な意見」の議事録に整えます。まとめ方（見出し＋箇条書き／表／文章）を選べます。メモに書かれていないことは足さない、という指示が、最初から入っています。</li>
+</ul>
+<p>どちらも、貼るだけで使えます。毎回、上の「良い例」の文章を書き直す手間が、なくなります。ほかの手順（次回の議題づくりなど）は、<a href="meeting-minutes-to-next-actions.html">議事録を「次の一手」に変える、3つの指示</a>で紹介しています。</p>
+<div class="note">書いたプロンプトや、入力した内容は、LB AI Prompt side bar の弊社のサーバーには送られず、弊社からは見えません。⚡ で入れた内容は、送り先のAIのサービスに渡ります。個人情報や社外秘の情報をAIに入れるときは、会社や学校のルールに沿って、伏せてから入れてください。</div>
+<h2 id="form">決定事項とToDoを、分ける</h2>
+<p>議事録で、いちばん混ざりやすいのが、「決定事項」と「ToDo」です。</p>
+<table>
+<tr><th></th><th>決定事項</th><th>ToDo</th></tr>
+<tr><td>意味</td><td>会議で、決まったこと</td><td>誰かが、やること</td></tr>
+<tr><td>例</td><td>新しい料金表は、来月1日から使う</td><td>Aさん：料金表の最終版を、金曜までに共有</td></tr>
+<tr><td>必要な情報</td><td>何が、決まったか</td><td>担当・期限・何を</td></tr>
+</table>
+<p>決定事項は、「〜に決まった」。ToDoは、「誰が、いつまでに、何をする」。この区別が、ついていないと、読んだ人が、動けません。AIの答えに、<strong>担当や期限のないToDoが残っていたら、それは、会議で決め忘れたこと</strong>です。AIに埋めさせず、会議の参加者に聞いて、人が、決めます。</p>
+<h2 id="check">人が確かめる5つの点</h2>
+<ol>
+<li><strong>担当者：</strong>発言した人と、やる人が、取り違えられていないか。</li>
+<li><strong>期限：</strong>会議で出ていない日付を、AIが作っていないか。</li>
+<li><strong>決まっていないこと：</strong>「検討する」と話しただけのことが、決定事項に入っていないか。</li>
+<li><strong>数字と固有名詞：</strong>金額・数量・社名・商品名が、メモと同じか。</li>
+<li><strong>送り先：</strong>社外の人にも送る議事録に、社内だけの話が、入っていないか。</li>
+</ol>
+<p>議事録は、参加者に、<strong>当日中に</strong>送って、「違っていたら、教えてください」と、一言、添えます。間違いは、早く見つけるほど、直しやすいです。</p>
+<h2 id="voice">録音がある会議のとき</h2>
+<p>会議を録音できるときは、音声を文字にして、そこから議事録を作る方法もあります。<a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>は、録音した会議から、文字起こし・要約・やることリストを、メールで受け取れるサービスです。登録や月額はいらず、使った分だけのお支払いです。録音するときは、参加者の同意を、先に取ってください。</p>
+<p>ただし、録音がない会議や、録音できない場では、この記事の、メモからの方法が、役に立ちます。道具が違っても、<strong>最後に人が、確かめる</strong>ところは、同じです。</p>
+<h2 id="fail">よくある失敗と直し方</h2>
+<table>
+<tr><th>失敗</th><th>なぜ起きるか</th><th>直し方</th></tr>
+<tr><td>議事録が、長すぎる</td><td>発言を、全部、拾ってしまう</td><td>「主な意見は、各3行まで」と、頼む。全体を、1ページに収める</td></tr>
+<tr><td>ToDoの担当が、違う</td><td>「Aさんが提案した」を、「Aさんがやる」と、読み違える</td><td>メモに、「→」の印で、担当を、はっきり書く</td></tr>
+<tr><td>決まっていないことが、決定になる</td><td>「前向きに検討」が、「決定」に見える</td><td>「保留」の欄を、必ず作る。決定は、◎のついたものだけ</td></tr>
+<tr><td>送るのが遅い</td><td>「あとで、まとめて」と、先延ばしにする</td><td>会議の直後の10分で、メモの整理まで、済ませる</td></tr>
+<tr><td>誰も、読まない</td><td>長い文章で、どこに大事なことがあるか分からない</td><td>最初に、「決定事項」と「ToDo」だけを、上に置く</td></tr>
+</table>
+<p>議事録は、書くことが、目的ではありません。<strong>次の行動が、変わること</strong>が、目的です。読んだ人が、「自分は、何をするのか」を、10秒で分かる形に、整えます。</p>
+<p>毎回、同じ形（目的・決定事項・ToDo・保留）で書くと、読む人が、慣れていきます。形を、固定するのも、AIに頼むときの、大きな利点です。</p>
+<p>最後に、メモを取る人が、会議の発言者を兼ねているときの工夫です。話しながらメモを取るのは、むずかしいので、<strong>会議の最後の3分</strong>で、「決まったことは、〇〇と〇〇ですね。ToDoは、Aさんが△△、Bさんが□□ですね」と、声に出して、確認します。この確認が、そのまま、議事録の核になります。AIに頼むときも、この3分のメモがあると、整理が、ずっと正確になります。</p>
+<p>AIに頼む前に、メモの<strong>日付と、会議の名前</strong>を、1行目に書いておくと、議事録の見出しに、そのまま使えます。小さなことですが、毎回の手間が、減ります。</p>
+<h2 id="next">次に読む</h2>
+<ul>
+<li><a href="meeting-minutes-to-next-actions.html">議事録を「次の一手」に変える、AIへの3つの指示</a>：ToDoの一覧、相手への連絡文、次回の議題</li>
+<li><a href="shorter-regular-meetings-from-last-todos.html">定例会議を短くする：前回の宿題から議題を組む</a>：30分の進め方</li>
+</ul>
+
+<aside class="cta-box">
+  <h2>選んで、整えて、いつものAIへ。</h2>
+  <p>LB AI Prompt side bar は、目的別のプロンプトを選んで、選択肢や空欄で整えて、ワンクリックでAIの入力欄に入れるための、Chrome のサイドパネルです。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+  <a class="btn btn-lg" href="../#how">くわしく見る</a>
+</aside>
+
+<div class="related">
+  <h2>あわせて読みたい</h2>
+  <div class="related-list">
+<a href="meeting-minutes-to-next-actions.html">議事録を「次の一手」に変える、AIへの3つの指示（ToDo・連絡文・次回の議題）</a>
+<a href="shorter-regular-meetings-from-last-todos.html">定例会議を短くする：前回の宿題から議題を組む、30分の進め方</a>
+<a href="presets-biz-ga-accounting.html">「ビジネス業務」タブ②：総務・経理編（通達・FAQ・議事録・仕訳・予実・資金繰り）</a>
+<a href="presets-text-basics.html">「万能・テキスト」タブ①：万能テンプレート・XMLタグ・逆質問・推敲・議事録・壁打ち</a>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../"><img src="../img/logo256.png" width="36" height="36" alt=""><span class="brand-name">AI Prompt <span>side bar</span></span></a>
+        <p>Liquid Block Inc.<br>株式会社リキッドブロック</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <a href="https://www.liquid-block.com/video-pool">Video Pool</a>
+        <a href="https://tablayers.liquid-block.com/">LB TAB Layers</a>
+        <a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://www.liquid-block.com/company">会社概要</a>
+        <a href="./">ブログ</a>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="../refund.html">返金・解約について</a>
+        <a href="mailto:info@liquid-block.com">お問い合わせ</a>
+      </div>
+    </div>
+    <p class="foot-note">ChatGPT・Claude・Gemini などの名称は、各社の商標です。本拡張機能は、各社とは関係のない、独立した製品です。</p>
+    <p class="foot-copy">© 2026 Liquid Block Inc.</p>
+  </div>
+</footer>
+
+<script src="../site.js" defer></script>
+</body>
+</html>
