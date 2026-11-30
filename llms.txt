@@ -80,6 +80,8 @@
 - [AIの間違い（ハルシネーション）を減らす頼み方：出典・根拠・「分からない」を言わせる](https://aipromptbar.liquid-block.com/blog/reduce-ai-hallucinations-prompts.html): AIは、もっともらしい間違いを、自信ありげに答えることがあります。資料を渡す、根拠を添えさせる、「分からない」と言わせる、など、間違いを減らす頼み方と、人が確かめる手順を紹介します。
 - [プロンプトのよくある失敗5つ：曖昧・目的がない・詰め込みすぎを直す](https://aipromptbar.liquid-block.com/blog/five-common-prompt-mistakes.html): AIの答えがいまひとつなとき、原因はプロンプトにあることが多いです。曖昧な言葉、目的がない、詰め込みすぎ、材料を渡さない、1回で諦める。5つの失敗と、その直し方を、悪い例と良い例で紹介します。
 - [SNSの投稿文を、AIと作る：ThreadsやXの下書きの頼み方と、自分らしさの残し方](https://aipromptbar.liquid-block.com/blog/write-social-posts-with-ai-threads-x.html): ThreadsやXの投稿を、AIに下書きしてもらうときの頼み方を紹介します。誰に・何を・どんな口調で、を決める型、3案を出して選ぶ方法、宣伝くさくしないコツと、投稿前の確認をまとめました。
+- [献立・買い物・旅行の計画を、AIに頼む：条件の伝え方と、確かめるべきこと](https://aipromptbar.liquid-block.com/blog/plan-meals-shopping-trips-with-ai.html): 今日の献立、1週間の買い物リスト、旅行の計画。AIに頼むと、考える時間が短くなります。条件の伝え方の型、悪い例と良い例、アレルギーや営業時間など、人が確かめることをまとめました。
+- [防災の備えを、AIでチェックする：わが家用のリストの作り方と、公式情報で確かめること](https://aipromptbar.liquid-block.com/blog/disaster-preparedness-checklist-with-ai.html): 防災の備えを、AIに手伝ってもらうと、わが家に合ったチェックリストが作れます。ただし、AIの答えは公的な情報ではありません。備蓄・持ち出し袋・連絡方法の作り方と、ハザードマップなど公式情報の確かめ方をまとめました。
 
 ## Blog (Japanese): 仕事術
 
@@ -98,3 +100,4 @@
 - [ES・履歴書をAIに添削してもらうときの注意：丸写しにしない、盛らない、数えて確かめる](https://aipromptbar.liquid-block.com/blog/es-resume-ai-feedback-cautions.html): ESや履歴書をAIに添削してもらうと、早く整います。でも、事実を変える、同じ文面になる、文字数が合わない、という落とし穴があります。頼み方の型と、自分の言葉で仕上げる手順をまとめました。
 - [契約書の確認を、AIに手伝ってもらう：できることと限界、弁護士に回す線引き](https://aipromptbar.liquid-block.com/blog/contract-check-with-ai-limits-lawyer.html): 契約書のチェックにAIを使うと、見落としが減ります。ただし、AIの答えは法律の助言ではありません。AIが得意なこと、苦手なこと、弁護士に回すべき条項の線引き、入力するときの秘密の守り方を具体的にまとめました。
 - [会議の議事録を、AIで整える：録音がなくても、手書きのメモから作る手順](https://aipromptbar.liquid-block.com/blog/meeting-minutes-from-notes-with-ai.html): 録音も文字起こしもなくても、会議のメモからAIで議事録は作れます。メモの取り方、AIへの頼み方、決定事項とToDoを分ける型、人が確かめる点を、悪い例と良い例でまとめました。
+- [提案書の骨子を、AIと作る：「課題→案→効果」の型と、ページごとの主張の書き方](https://aipromptbar.liquid-block.com/blog/proposal-outline-with-ai-problem-solution-effect.html): 提案書は、書き始める前の骨子で、半分が決まります。課題、案、効果、進め方の型と、各ページのタイトルを主張の一文にするコツ、AIに骨子を頼む方法、弱点を指摘してもらう使い方をまとめました。
