@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方｜LB AI Prompt side bar</title>
+<meta name="description" content="画像生成AIで、同じ構図のまま、光だけを変えて雰囲気を試す方法です。固定する部分と変える部分の分け方、光を決める4つの要素、光の言葉の一覧、よくある失敗を、悪い例と良い例で説明します。">
+<link rel="canonical" href="https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html">
+<meta name="theme-color" content="#0b0711">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LB AI Prompt side bar">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方｜LB AI Prompt side bar">
+<meta property="og:description" content="画像生成AIで、同じ構図のまま、光だけを変えて雰囲気を試す方法です。固定する部分と変える部分の分け方、光を決める4つの要素、光の言葉の一覧、よくある失敗を、悪い例と良い例で説明します。">
+<meta property="og:url" content="https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html">
+<meta property="og:image" content="https://aipromptbar.liquid-block.com/img/blog/image-ai-change-only-the-light-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/logo256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../legal.css">
+<link rel="stylesheet" href="../blog.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方",
+ "description": "画像生成AIで、同じ構図のまま、光だけを変えて雰囲気を試す方法です。固定する部分と変える部分の分け方、光を決める4つの要素、光の言葉の一覧、よくある失敗を、悪い例と良い例で説明します。",
+ "datePublished": "2026-12-03",
+ "dateModified": "2026-12-03",
+ "inLanguage": "ja",
+ "image": "https://aipromptbar.liquid-block.com/img/blog/image-ai-change-only-the-light-og.jpg",
+ "mainEntityOfPage": "https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html",
+ "author": {
+  "@type": "Organization",
+  "name": "株式会社リキッドブロック（Liquid Block Inc.）",
+  "url": "https://www.liquid-block.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Liquid Block Inc.",
+  "url": "https://www.liquid-block.com",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aipromptbar.liquid-block.com/img/logo256.png"
+  }
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "LB AI Prompt side bar",
+  "url": "https://aipromptbar.liquid-block.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "LB AI Prompt side bar",
+   "item": "https://aipromptbar.liquid-block.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ブログ",
+   "item": "https://aipromptbar.liquid-block.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方",
+   "item": "https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.8 4.2 13.4h6.1l-1.4 8.8 10.9-12.6h-6.3z"/></symbol></svg>
+<header class="site-header scrolled" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="LB AI Prompt side bar（トップへ）">
+      <img src="../img/logo256.png" width="36" height="36" alt="">
+      <span class="brand-name">AI Prompt <span>side bar</span></span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="../#how">使い方</a>
+      <a href="../#features">機能</a>
+      <a href="../#commands">コマンド</a>
+      <a href="../#privacy">プライバシー</a>
+      <a href="../#pricing">料金</a>
+      <a href="../#faq">FAQ</a>
+      <a href="./">ブログ</a>
+      <details class="lang-menu"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>JA</summary><div class="lang-list"><a href="../" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a></div></details>
+    </nav>
+    <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/eilgmkiljehjhpdienfpahaogneahmeh?hl=ja" target="_blank" rel="noopener" aria-label="Chromeに追加（Chrome ウェブストアが開きます）">Chromeに追加<small>無料</small></a>
+  </div>
+</header>
+
+<section class="post-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap legal-wrap">
+    <p class="eyebrow">ブログ</p>
+    <h1>画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方</h1>
+    <div class="post-meta">
+      <span class="post-tag">プロンプトの書き方</span>
+      <span><time datetime="2026-12-03">2026年12月3日</time></span>
+      <span>読む時間：約8分</span>
+    </div>
+  </div>
+</section>
+
+<main class="legal article" id="content">
+<div class="wrap legal-wrap">
+<figure class="post-cover"><img src="../img/blog/image-ai-change-only-the-light.webp" width="1344" height="756" alt="画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方のイメージ" fetchpriority="high"></figure>
+<p class="post-lead">画像生成AIで、「もう少しドラマチックに」と頼んだら、人物も背景も、まるごと変わってしまった。そんな経験はありませんか。原因は、<strong>一度に、たくさんのことを変えている</strong>ことです。この記事では、構図はそのままで、<strong>光だけ</strong>を入れ替えて、雰囲気を比べる方法を紹介します。</p>
+<nav class="toc" aria-label="目次"><b>CONTENTS</b>
+<ol>
+<li><a href="#why">雰囲気を変えたいのに、全部変わってしまう理由</a></li>
+<li><a href="#split">固定する部分と、変える部分を分ける</a></li>
+<li><a href="#four">光を決める4つの要素</a></li>
+<li><a href="#words">光の言葉の一覧</a></li>
+<li><a href="#steps">手順：1枚ずつ、光だけ入れ替える</a></li>
+<li><a href="#bad">悪い例と、良い例</a></li>
+<li><a href="#pitfall">よくある失敗</a></li>
+<li><a href="#more">もう1つの例：商品の写真で、光を選ぶ</a></li>
+<li><a href="#tool">手間を減らす道具</a></li>
+<li><a href="#next">次に読む</a></li>
+</ol></nav>
+<h2 id="why">雰囲気を変えたいのに、全部変わってしまう理由</h2>
+<p>画像生成AIは、同じ文章を送っても、毎回、少しずつ違う絵を返します。そのうえ、「雰囲気を変えて」のような曖昧な頼み方だと、AIは、人物・服・背景・色など、<strong>手当たり次第に</strong>変えてしまいます。</p>
+<p>光だけを変えて比べたいなら、光以外を、できるだけ動かさないことが大事です。理科の実験と同じで、<strong>変える条件は、1回に1つ</strong>にします。</p>
+<h2 id="split">固定する部分と、変える部分を分ける</h2>
+<p>プロンプトを、2つの部分に分けて書きます。</p>
+<ul>
+<li><strong>固定する部分</strong>：被写体、ポーズ、構図、レンズの感じ、背景、画面の比率。</li>
+<li><strong>変える部分</strong>：光だけ。</li>
+</ul>
+<div class="prompt-box"><div class="prompt-box-label">プロンプトの骨組み（例）</div><pre>【固定】窓辺に立つ30代の女性の上半身。正面からやや斜め。50mm のレンズのような、自然な遠近感。背景は、無地の壁。落ち着いた表情。
+【変える】光：（ここだけ、毎回、入れ替える）</pre></div><p>固定する部分は、一度決めたら、<strong>1文字も変えずに</strong>コピーして使います。言い換えると、AIには別の指示に見えるからです。</p>
+<h2 id="four">光を決める4つの要素</h2>
+<p>「いい感じの光」と書いても、AIには伝わりません。光は、次の4つで、言葉にできます。</p>
+<table>
+<tr><th>要素</th><th>選ぶこと</th><th>例</th></tr>
+<tr><td>時間帯</td><td>いつの光か</td><td>朝、昼、夕暮れ（ゴールデンアワー）、日没直後（ブルーアワー）、夜</td></tr>
+<tr><td>向き</td><td>どこから当たるか</td><td>正面、横、斜め上、後ろ（逆光）、真上、下から</td></tr>
+<tr><td>硬さ</td><td>影の濃さ・輪郭</td><td>硬い光（影がくっきり）、やわらかい光（影がぼんやり）</td></tr>
+<tr><td>色</td><td>光の色あい</td><td>温かいオレンジ、冷たい青、白、ネオンの色つきの光</td></tr>
+</table>
+<p>たとえば「夕暮れの、横からの、やわらかい、オレンジ色の光」のように、4つを1文にまとめると、AIが受け取りやすくなります。</p>
+<h2 id="words">光の言葉の一覧</h2>
+<p>よく使う光を、見え方と向く場面で整理しました。まず、この中から選んで、入れ替えてみてください。</p>
+<table>
+<tr><th>光の言葉</th><th>見え方</th><th>向く場面</th></tr>
+<tr><td>ゴールデンアワー（夕暮れの温かな光）</td><td>温かく、影が長く伸びる</td><td>人物や風景を、やさしい印象にしたいとき</td></tr>
+<tr><td>ブルーアワー（日没直後の青い光）</td><td>静かで、少し冷たい</td><td>余韻のある場面、夜の入口</td></tr>
+<tr><td>逆光（バックライト）</td><td>輪郭が光る。顔は暗くなりやすい</td><td>印象に残るカット</td></tr>
+<tr><td>横からの光（サイドライト）</td><td>影がはっきりして、立体的</td><td>重みのある、真剣な雰囲気</td></tr>
+<tr><td>やわらかい窓の光（拡散光）</td><td>影がやわらかく、自然</td><td>ポートレート、商品の写真</td></tr>
+<tr><td>キャンドルライト</td><td>温かく揺らぐ、小さな光</td><td>親密な場面、静かな場面</td></tr>
+<tr><td>ネオンの光</td><td>色つきの光が、濡れた地面などに映る</td><td>夜の街、近未来の雰囲気</td></tr>
+</table>
+<h2 id="steps">手順：1枚ずつ、光だけ入れ替える</h2>
+<ol>
+<li><strong>基準の1枚を決める</strong>：固定する部分だけで、まず1枚つくる。人物と構図が、気に入るまで直します。</li>
+<li><strong>光を、1つ入れる</strong>：「変える部分」に、光の言葉を1つだけ入れて、生成します。</li>
+<li><strong>光だけを、入れ替える</strong>：固定する部分は、そのまま。光の言葉だけを変えて、もう一度つくります。</li>
+<li><strong>3〜4種類、並べて比べる</strong>：1枚だけで、良し悪しを決めないでください。同じ光でも、生成のたびに、少し違うからです。</li>
+<li><strong>気に入った光を、メモする</strong>：どの言葉で、どう見えたかを、残しておくと、次から迷いません。</li>
+</ol>
+<p>乱数の種（シード）を固定できる画像生成AIなら、固定すると、構図のぶれが、さらに減ります。ただし、固定の機能があるかどうかは、AIごとに違います。公式の案内で確かめてください。</p>
+<h2 id="bad">悪い例と、良い例</h2>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例（何を変えるのか分からない）</div><pre>この写真を、もっとドラマチックな雰囲気にして。</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例（光だけを指定して、ほかを固定）</div><pre>窓辺に立つ30代の女性の上半身。正面からやや斜め。背景は無地の壁。落ち着いた表情。
+光：日没直後の、冷たい青い光。窓から、横に差し込む。影は、やわらかい。
+光以外の条件は、変えないこと。</pre></div><p>良い例は、光を、時間帯・向き・硬さ・色の4つで書いています。「ドラマチック」のような、人によって意味が違う言葉は、使っていません。</p>
+<h2 id="pitfall">よくある失敗</h2>
+<ul>
+<li><strong>光を、2つも3つも足す</strong>：「夕暮れ、ネオン、キャンドル」のように重ねると、AIが混乱します。まず、1つだけです。</li>
+<li><strong>色の言葉と、光の言葉が食い違う</strong>：「温かい夕暮れの光」と「冷たい青い光」を、一緒に書かないようにします。</li>
+<li><strong>時間帯と、背景が合わない</strong>：夜と書いたのに、背景が明るい、など。背景の説明にも、時間帯のことばを入れておきます。</li>
+<li><strong>光と一緒に、ほかも直してしまう</strong>：服の色や、表情まで、一緒に変えると、何が効いたのか分からなくなります。</li>
+<li><strong>説明を長くしすぎる</strong>：光の言葉は、1文で十分です。長くすると、ほかの条件が、薄まります。</li>
+</ul>
+<h2 id="more">もう1つの例：商品の写真で、光を選ぶ</h2>
+<p>光は、人物だけでなく、商品の写真でも、印象を大きく左右します。たとえば、「白いマグカップが、木のテーブルに置かれている。斜め上から。背景は無地」を固定して、光だけを入れ替えます。</p>
+<table>
+<tr><th>光</th><th>伝わる印象</th><th>向く使い道</th></tr>
+<tr><td>朝の、やわらかい窓の光</td><td>清潔、すっきり</td><td>通販サイトの、商品写真</td></tr>
+<tr><td>夕暮れの、温かい光</td><td>くつろぎ、やさしさ</td><td>暮らしの提案ページ</td></tr>
+<tr><td>横からの、強めの光</td><td>質感、陰影、重み</td><td>こだわりの、素材の紹介</td></tr>
+</table>
+<p>売りたい印象から、逆算して、光を選びます。「光は、印象を選ぶスイッチ」と考えると、迷いません。</p>
+<h2 id="tool">手間を減らす道具</h2>
+<p>この「固定して、光だけ入れ替える」やり方は、選択肢から選ぶ形のコマンドと相性がよいです。LB AI Prompt side bar の「T2I (画像)」タブには、次のコマンドがあります。</p>
+<h3>映画風ポートレート（開くと「シネマティックポートレート」） <span class="post-tag" style="color:var(--rose);background:var(--paper-2);box-shadow:none;vertical-align:.15em">無料のおすすめ</span></h3>
+<p>映画のワンシーンのような人物写真です。構図・照明・レンズ・画面の比率を、選択肢から選んで、組み合わせます。「照明」の項目だけを、ゴールデンアワー、ブルーアワー、逆光、キャンドルライトなどに入れ替えれば、ほかの条件を固定したまま、光だけを比べられます。</p>
+<ul>
+<li><strong>こんなときに</strong>：同じ人物と構図で、光を何種類か試したいとき</li>
+<li><strong>選ぶ・書く項目</strong>：被写体、構図、照明、レンズ、画面の比率</li>
+</ul>
+<p>同じタブには、光の演出に特化したコマンドもあります（「レンブラント照明」「明暗の強い光（キアロスクーロ）」「光の筋（薄明光線）」など。有料のコマンドです）。くわしくは、<a href="presets-t2i-cinematic.html">T2Iタブ①の解説</a>にまとめています。</p>
+<p>はじめの14日間は、すべてのコマンドを、カードの登録なしで、無料で試せます。コマンドの中身（AIに渡す文章）は、アプリの中で、確かめながら使えます。</p>
+<div class="note">作った画像・動画を仕事や販売に使うときは、各サービスの利用規約で、商用利用ができるかを確かめてください（規約の中身は、サービスごとに違い、変わることもあります）。</div>
+<div class="note">「無料のおすすめ」の印があるコマンドは、無料版でずっと使えます。ほかのコマンドは、はじめの14日間のお試し（カードの登録なし）か、有料プランで使えます（<a href="free-trial-plans.html">無料版と有料プランの違い</a>）。</div>
+<div class="note">書いたプロンプトや、入力した内容は、LB AI Prompt side bar の弊社のサーバーには送られず、弊社からは見えません。⚡ で入れた内容は、送り先のAIのサービスに渡ります。個人情報や社外秘の情報、他人の写真をAIに入れるときは、会社や学校のルール、各サービスの規約に沿ってください。</div>
+<h2 id="next">次に読む</h2>
+<ul>
+<li><a href="image-ai-prompt-tips.html">画像生成AIに、思いどおりの絵を出させるプロンプトのコツ</a>：光以外の、基本の書き方。</li>
+<li><a href="presets-t2i-cinematic.html">「T2I（画像）」タブ①：映画のような光・レンズ・構図のコマンド</a>：選択肢の一覧と、使いどころ。</li>
+</ul>
+
+<aside class="cta-box">
+  <h2>選んで、整えて、いつものAIへ。</h2>
+  <p>LB AI Prompt side bar は、目的別のプロンプトを選んで、選択肢や空欄で整えて、ワンクリックでAIの入力欄に入れるための、Chrome のサイドパネルです。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+  <a class="btn btn-lg" href="../#how">くわしく見る</a>
+</aside>
+
+<div class="related">
+  <h2>あわせて読みたい</h2>
+  <div class="related-list">
+<a href="image-ai-prompt-tips.html">画像生成AIのプロンプトのコツ：主題・構図・光・スタイルの伝え方</a>
+<a href="presets-t2i-cinematic.html">「T2I（画像）」タブ①：映画のような光・レンズ・構図の12のコマンド</a>
+<a href="five-common-prompt-mistakes.html">プロンプトのよくある失敗5つ：曖昧・目的がない・詰め込みすぎを直す</a>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../"><img src="../img/logo256.png" width="36" height="36" alt=""><span class="brand-name">AI Prompt <span>side bar</span></span></a>
+        <p>Liquid Block Inc.<br>株式会社リキッドブロック</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <a href="https://www.liquid-block.com/video-pool">Video Pool</a>
+        <a href="https://tablayers.liquid-block.com/">LB TAB Layers</a>
+        <a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://www.liquid-block.com/company">会社概要</a>
+        <a href="./">ブログ</a>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="../refund.html">返金・解約について</a>
+        <a href="mailto:info@liquid-block.com">お問い合わせ</a>
+      </div>
+    </div>
+    <p class="foot-note">ChatGPT・Claude・Gemini などの名称は、各社の商標です。本拡張機能は、各社とは関係のない、独立した製品です。</p>
+    <p class="foot-copy">© 2026 Liquid Block Inc.</p>
+  </div>
+</footer>
+
+<script src="../site.js" defer></script>
+</body>
+</html>

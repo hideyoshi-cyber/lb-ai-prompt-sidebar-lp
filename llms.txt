@@ -83,6 +83,7 @@
 - [献立・買い物・旅行の計画を、AIに頼む：条件の伝え方と、確かめるべきこと](https://aipromptbar.liquid-block.com/blog/plan-meals-shopping-trips-with-ai.html): 今日の献立、1週間の買い物リスト、旅行の計画。AIに頼むと、考える時間が短くなります。条件の伝え方の型、悪い例と良い例、アレルギーや営業時間など、人が確かめることをまとめました。
 - [防災の備えを、AIでチェックする：わが家用のリストの作り方と、公式情報で確かめること](https://aipromptbar.liquid-block.com/blog/disaster-preparedness-checklist-with-ai.html): 防災の備えを、AIに手伝ってもらうと、わが家に合ったチェックリストが作れます。ただし、AIの答えは公的な情報ではありません。備蓄・持ち出し袋・連絡方法の作り方と、ハザードマップなど公式情報の確かめ方をまとめました。
 - [読書メモ・勉強の復習を、AI先生と進める：答えを聞かず、自分で言えるようになる使い方](https://aipromptbar.liquid-block.com/blog/study-and-reading-notes-with-ai-teacher.html): AIに答えを聞くだけでは、勉強は進みません。質問しながら一歩ずつ教えてもらう、自分の言葉で説明する、確認テストを作る、の3つで、読書メモと復習を進める方法をまとめました。
+- [画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方](https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html): 画像生成AIで、同じ構図のまま、光だけを変えて雰囲気を試す方法です。固定する部分と変える部分の分け方、光を決める4つの要素、光の言葉の一覧、よくある失敗を、悪い例と良い例で説明します。
 
 ## Blog (Japanese): 仕事術
 
