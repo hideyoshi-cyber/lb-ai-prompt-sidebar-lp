@@ -85,6 +85,7 @@
 - [読書メモ・勉強の復習を、AI先生と進める：答えを聞かず、自分で言えるようになる使い方](https://aipromptbar.liquid-block.com/blog/study-and-reading-notes-with-ai-teacher.html): AIに答えを聞くだけでは、勉強は進みません。質問しながら一歩ずつ教えてもらう、自分の言葉で説明する、確認テストを作る、の3つで、読書メモと復習を進める方法をまとめました。
 - [画像生成で「光だけ」を変える：同じ構図のまま、雰囲気を変えるプロンプトの作り方](https://aipromptbar.liquid-block.com/blog/image-ai-change-only-the-light.html): 画像生成AIで、同じ構図のまま、光だけを変えて雰囲気を試す方法です。固定する部分と変える部分の分け方、光を決める4つの要素、光の言葉の一覧、よくある失敗を、悪い例と良い例で説明します。
 - [画像生成で、同じ人物を出し続けるには：顔と服装を揃える「キャラ設定カード」の作り方](https://aipromptbar.liquid-block.com/blog/keep-same-character-in-ai-images.html): 画像生成AIで、同じキャラクターを何枚も出したいときの方法です。外見を言葉で固定する「キャラ設定カード」の作り方、変えてよい部分と固定する部分、崩れたときの直し方、実在の人物を扱うときの注意をまとめました。
+- [画像から動画をつくるプロンプト：静止画を「動かしすぎない」指示の書き方](https://aipromptbar.liquid-block.com/blog/image-to-video-ai-prompt-subtle-motion.html): 静止画を動画生成AIで動かすときの、プロンプトの書き方です。見た目は画像に任せて動きだけを書く考え方、動きの量の言葉、動かさないものの伝え方、顔が崩れるときの直し方を、悪い例と良い例で説明します。
 
 ## Blog (Japanese): 仕事術
 
