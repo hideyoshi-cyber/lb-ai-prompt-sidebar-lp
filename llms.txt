@@ -88,6 +88,7 @@
 - [画像から動画をつくるプロンプト：静止画を「動かしすぎない」指示の書き方](https://aipromptbar.liquid-block.com/blog/image-to-video-ai-prompt-subtle-motion.html): 静止画を動画生成AIで動かすときの、プロンプトの書き方です。見た目は画像に任せて動きだけを書く考え方、動きの量の言葉、動かさないものの伝え方、顔が崩れるときの直し方を、悪い例と良い例で説明します。
 - [動画生成AI向け・カメラワークの言葉の辞典：パン、ドリー、オービットの違いと書き方](https://aipromptbar.liquid-block.com/blog/camera-work-terms-for-video-ai-prompts.html): 動画生成AIのプロンプトに使える、カメラワークの言葉をまとめた辞典です。パン・チルト・ズーム・ドリー・トラッキング・オービットの違い、アングルと速さの言葉、書く順番、悪い例と良い例を説明します。
 - [YouTubeサムネイルをAIで作る：文字の余白を先に決める、構図の考え方](https://aipromptbar.liquid-block.com/blog/youtube-thumbnail-with-ai-text-space-first.html): YouTubeのサムネイルを画像生成AIで作るときの考え方です。文字を入れる余白を先に決める理由、人物と文字の配置、背景の明るさ、文字をあとから入れる方法、小さく見て確かめる手順を、悪い例と良い例で説明します。
+- [ロゴ・3Dアイコンの素材をAIで作る：シリーズで揃える手順と、使う前の確認](https://aipromptbar.liquid-block.com/blog/make-logo-and-3d-icon-materials-with-ai.html): 画像生成AIで、ロゴやアイコンの素材を作るときの手順です。形を単純にする、背景を白にする、質感・視点・色をそろえてシリーズ化する、小さく表示して確かめる、商標と利用規約を確認する、までをまとめました。
 
 ## Blog (Japanese): 仕事術
 
