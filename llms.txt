@@ -91,6 +91,7 @@
 - [ロゴ・3Dアイコンの素材をAIで作る：シリーズで揃える手順と、使う前の確認](https://aipromptbar.liquid-block.com/blog/make-logo-and-3d-icon-materials-with-ai.html): 画像生成AIで、ロゴやアイコンの素材を作るときの手順です。形を単純にする、背景を白にする、質感・視点・色をそろえてシリーズ化する、小さく表示して確かめる、商標と利用規約を確認する、までをまとめました。
 - [ChatGPT・Claude・Gemini の使い分け：「どれが良いか」ではなく「何を頼むか」で選ぶ](https://aipromptbar.liquid-block.com/blog/chatgpt-claude-gemini-how-to-choose.html): ChatGPT・Claude・Gemini の違いで迷う人へ。優劣ではなく、頼む内容で使い分ける考え方です。頼むことを6つに分ける表、よく聞く傾向、自分の依頼で試す手順、1つに絞るか複数使うかの決め方をまとめました。
 - [NotebookLM の使い方：資料を入れて質問する前の「下ごしらえ」](https://aipromptbar.liquid-block.com/blog/notebooklm-prepare-sources-before-asking.html): NotebookLM に資料を入れて質問するときの、下ごしらえの方法です。目的を1行で決める、資料を選ぶ、名前を整える、ログインが必要なページを本文にする、役割を設定する、質問の型まで、チェックリストでまとめました。
+- [AI費用の考え方：無料で足りる人、有料が要る人の見分け方](https://aipromptbar.liquid-block.com/blog/ai-cost-free-or-paid-how-to-decide.html): 生成AIは、無料のままで足りるのか、有料にするべきか。使う頻度・資料の量・仕事での利用などの質問表、1か月の記録の取り方、サブスクの棚卸し、LB AI Prompt side bar の無料版・お試し・有料の整理をまとめました。
 
 ## Blog (Japanese): 仕事術
 
