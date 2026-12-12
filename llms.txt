@@ -94,6 +94,10 @@
 - [AI費用の考え方：無料で足りる人、有料が要る人の見分け方](https://aipromptbar.liquid-block.com/blog/ai-cost-free-or-paid-how-to-decide.html): 生成AIは、無料のままで足りるのか、有料にするべきか。使う頻度・資料の量・仕事での利用などの質問表、1か月の記録の取り方、サブスクの棚卸し、LB AI Prompt side bar の無料版・お試し・有料の整理をまとめました。
 - [プロンプトのテンプレートを、チームで共有するには：ひな形・名前・更新のルール](https://aipromptbar.liquid-block.com/blog/share-prompt-templates-in-your-team.html): チームでプロンプトのテンプレートを共有する方法です。共有する5つの中身、ひな形、名前の付け方、版と更新日の管理、月1回の見直し、入れてはいけない情報、LB AI Prompt side bar でのバックアップと案件セットの使い方をまとめました。
 
+## Blog (Japanese): AI図鑑
+
+- [生成AIの特徴と使い分け一覧：用途から選ぶ、全22のAIの比べ方【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-guide.html): 生成AIが多すぎて選べない人へ。文章・調べもの、画像、動画、3D・アプリ作りの4つの用途に分けて、22のAIを1〜2行で紹介します。頼むことから選ぶ型、よくある間違い、無料で試すときの注意もまとめました。
+
 ## Blog (Japanese): 仕事術
 
 - [議事録を「次の一手」に変える、AIへの3つの指示（ToDo・連絡文・次回の議題）](https://aipromptbar.liquid-block.com/blog/meeting-minutes-to-next-actions.html): 会議の議事録は、読んで終わりにすると、次の行動につながりません。決定事項とToDoの抜き出し、相手に送る文面、次の会議の議題づくりの3つを、AIに頼む順番と、人が確かめる点にまとめました。
