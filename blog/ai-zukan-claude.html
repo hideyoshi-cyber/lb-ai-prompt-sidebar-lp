@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】｜LB AI Prompt side bar</title>
+<meta name="description" content="Claudeは、Anthropicが開発した対話型のAIです。公式の説明で確かめた特徴、長い文章や資料を扱う使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。">
+<link rel="canonical" href="https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html">
+<meta name="theme-color" content="#0b0711">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LB AI Prompt side bar">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】｜LB AI Prompt side bar">
+<meta property="og:description" content="Claudeは、Anthropicが開発した対話型のAIです。公式の説明で確かめた特徴、長い文章や資料を扱う使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。">
+<meta property="og:url" content="https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html">
+<meta property="og:image" content="https://aipromptbar.liquid-block.com/img/blog/ai-zukan-claude-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/logo256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../legal.css">
+<link rel="stylesheet" href="../blog.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】",
+ "description": "Claudeは、Anthropicが開発した対話型のAIです。公式の説明で確かめた特徴、長い文章や資料を扱う使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。",
+ "datePublished": "2026-12-15",
+ "dateModified": "2026-12-15",
+ "inLanguage": "ja",
+ "image": "https://aipromptbar.liquid-block.com/img/blog/ai-zukan-claude-og.jpg",
+ "mainEntityOfPage": "https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html",
+ "author": {
+  "@type": "Organization",
+  "name": "株式会社リキッドブロック（Liquid Block Inc.）",
+  "url": "https://www.liquid-block.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Liquid Block Inc.",
+  "url": "https://www.liquid-block.com",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aipromptbar.liquid-block.com/img/logo256.png"
+  }
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "LB AI Prompt side bar",
+  "url": "https://aipromptbar.liquid-block.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "LB AI Prompt side bar",
+   "item": "https://aipromptbar.liquid-block.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ブログ",
+   "item": "https://aipromptbar.liquid-block.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】",
+   "item": "https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.8 4.2 13.4h6.1l-1.4 8.8 10.9-12.6h-6.3z"/></symbol></svg>
+<header class="site-header scrolled" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="LB AI Prompt side bar（トップへ）">
+      <img src="../img/logo256.png" width="36" height="36" alt="">
+      <span class="brand-name">AI Prompt <span>side bar</span></span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="../#how">使い方</a>
+      <a href="../#features">機能</a>
+      <a href="../#commands">コマンド</a>
+      <a href="../#privacy">プライバシー</a>
+      <a href="../#pricing">料金</a>
+      <a href="../#faq">FAQ</a>
+      <a href="./">ブログ</a>
+      <details class="lang-menu"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>JA</summary><div class="lang-list"><a href="../" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a></div></details>
+    </nav>
+    <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/eilgmkiljehjhpdienfpahaogneahmeh?hl=ja" target="_blank" rel="noopener" aria-label="Chromeに追加（Chrome ウェブストアが開きます）">Chromeに追加<small>無料</small></a>
+  </div>
+</header>
+
+<section class="post-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap legal-wrap">
+    <p class="eyebrow">ブログ</p>
+    <h1>Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】</h1>
+    <div class="post-meta">
+      <span class="post-tag">AI図鑑</span>
+      <span><time datetime="2026-12-15">2026年12月15日</time></span>
+      <span>読む時間：約9分</span>
+    </div>
+  </div>
+</section>
+
+<main class="legal article" id="content">
+<div class="wrap legal-wrap">
+<figure class="post-cover"><img src="../img/blog/ai-zukan-claude.webp" width="1344" height="756" alt="Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】のイメージ" fetchpriority="high"></figure>
+<p class="post-lead">「長い資料を読ませたい」「文章をていねいに直してほしい」と思ったときに、候補になるAIのひとつがClaudeです。この記事では、Claudeの<strong>特徴と向いている使い道</strong>、そして<strong>資料や文章を扱うときの頼み方のコツ</strong>を、悪い例と良い例で説明します。</p>
+<nav class="toc" aria-label="目次"><b>CONTENTS</b>
+<ol>
+<li><a href="#quick">3秒でわかるClaude</a></li>
+<li><a href="#feature">主な特徴とできること</a></li>
+<li><a href="#use">使い道：仕事と暮らしの3例</a></li>
+<li><a href="#ask">頼み方のコツ</a></li>
+<li><a href="#tool">LB AI Prompt side bar での使い方</a></li>
+<li><a href="#other">ほかのAIとの使い分け</a></li>
+<li><a href="#next">あわせて読む</a></li>
+</ol></nav>
+<div class="note">この記事は2026年10月時点の公式の案内をもとに書いています。料金や機能は変わることがあるので、最新の情報は公式サイトで確認してください。</div>
+<h2 id="quick">3秒でわかるClaude</h2>
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>開発元</td><td>Anthropic</td></tr>
+<tr><td>種類</td><td>文章・調べもの（対話型のAI）</td></tr>
+<tr><td>得意な傾向</td><td>文章の下書きや編集、ファイルを読ませての整理・分析など、「資料を渡して仕上げを頼む」使い方</td></tr>
+<tr><td>苦手・注意</td><td>ほかのAIと同じく、間違えることがある。渡していない事実を補って書くことがあるので、事実は自分で渡し、読み返す</td></tr>
+<tr><td>向いている人</td><td>文章の下書き・推敲が多い人。資料やファイルを渡して整理したい人</td></tr>
+<tr><td>公式サイト</td><td><a href="https://claude.ai/" target="_blank" rel="noopener">claude.ai（公式）</a></td></tr>
+</table>
+<h2 id="feature">主な特徴とできること</h2>
+<p>Anthropicの公式の製品ページでは、Claudeは、質問に答えるだけでなく、<strong>実際の仕事を進めるAIのアシスタント</strong>として紹介されています。ここでは、公式の説明で確かめた特徴を3つ選びました。</p>
+<h3>1. 文章の下書き・編集・分析</h3>
+<p>公式ページには、最初の下書き、編集、ブリーフ（要点をまとめた資料）づくり、複数のデータの突き合わせや、図表づくりなどが、できることとして挙がっています。やりたいことを普通の言葉で頼むと、確認して直せる形の仕上がりが返ってくる、という説明です。</p>
+<h3>2. ファイルを読んで、資料もつくれる</h3>
+<p>Word・PDF・Excel・PowerPoint・CSV・画像・コードなどのファイルを読み、文書・表計算・スライドをつくったり、直したりできると書かれています。ファイルを渡して頼めるのは、<strong>手元の資料から答えを作りたい</strong>ときに便利です。使えるファイルの種類や量は、プランで変わることがあるので、公式のヘルプで確かめてください。</p>
+<h3>3. プロジェクトや保存した指示で、続きの仕事を進められる</h3>
+<p>公式ページには、メモリ、プロジェクト、保存した指示などで、文脈を引き継げることが書かれています。同じ種類の仕事を何度も頼むときは、役割や口調を、いったん決めておくと、毎回の説明が減ります。ほかにも、コーディング向けの機能や、外部のアプリとの連携などがありますが、変更が多いので、公式で最新を確認してください。</p>
+<h2 id="use">使い道：仕事と暮らしの3例</h2>
+<ol>
+<li><strong>仕事：長めの報告書や議事メモの要約。</strong>文章を貼る（またはファイルを渡す）ところから始めて、「3行の要約」と「決定事項と宿題の表」の2つを頼みます。数字は、元の資料で見比べます。</li>
+<li><strong>仕事：自分の文章の推敲。</strong>下書きを貼って、「意味は変えずに、読みやすくしてください。直した理由も、短く書いてください」と頼みます。直された所が、意図に合うかを、自分で選びます。</li>
+<li><strong>暮らし：長い書類の読み解きの手伝い。</strong>契約書や案内状の文章を貼って、「やさしい言葉に言い直して」と頼みます。お金や権利の判断は、AIの答えだけで決めず、専門家や窓口に確かめます。</li>
+</ol>
+<h2 id="ask">頼み方のコツ</h2>
+<p>資料を渡して頼むときは、<strong>「何を材料にして、何を出すか」</strong>を、はっきり分けて書くのがコツです。材料（資料）と、頼むこと（指示）が混ざると、AIが、どこまでが資料の内容か分からなくなります。</p>
+<h3>コツ1：資料と指示を、区切って渡す</h3>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例（資料と指示が混ざる）</div><pre>この前の会議のメモです。うちの課の状況はこんな感じで、売上は先月より少し上がって、課題もあって……（長い文章が続く）……それで、まとめて。</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例（区切って、出す形を決める）</div><pre>次の【会議メモ】だけを材料にして、まとめてください。メモに書いていないことは、足さないでください。
+
+【出す形】
+1. 3行の要約
+2. 決まったこと（箇条書き）
+3. 宿題（担当者・期限の表。不明な所は「不明」と書く）
+
+【会議メモ】
+（ここに貼る）</pre></div><p>「メモに書いていないことは足さない」「不明は不明と書く」の2つを入れると、<strong>AIが気をきかせて、ありそうなことを補ってしまう</strong>のを防げます。</p>
+<h3>コツ2：直してほしい「基準」を伝える</h3>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例（基準がない）</div><pre>この文章をよくして。</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例（基準と制約を渡す）</div><pre>次の文章を、取引先に送るメール向けに直してください。
+・意味と事実は変えない
+・1文を短く、全体で200字以内
+・敬語は、ていねいだが、かたすぎない
+直した文章のあとに、直した点を3つ、短く書いてください。
+
+【文章】
+（ここに貼る）</pre></div><p>「何を直すか」と「何を変えないか」の両方を伝えると、意図に近い直しが返ってきます。「直した点を書いて」と頼むと、<strong>AIの手が、どこに入ったかが見える</strong>ので、確認が楽になります。</p>
+<h2 id="tool">LB AI Prompt side bar での使い方</h2>
+<p>LB AI Prompt side bar の上のAIランチャーに、Claudeのアイコンがあります。Claudeは、<strong>「⚡ 挿入」で、入力欄にそのまま入ります</strong>（画面が変わって見つからないときは、自動でコピーになります）。ファイルを渡したいときは、Claudeのページで、直接ファイルを添付してください。</p>
+<ul>
+<li><strong>「万能・テキスト」タブの「文章推敲・リライト」</strong> <span class="post-tag" style="color:var(--rose);background:var(--paper-2);box-shadow:none;vertical-align:.15em">無料のおすすめ</span>：上のコツ2のような、直しの頼み方を、選択肢で整えて入れられます。無料版で使えます。</li>
+<li><strong>同じタブの「万能テンプレート」「議事録・ToDo抽出」</strong> <span class="post-tag" style="color:var(--rose);background:var(--paper-2);box-shadow:none;vertical-align:.15em">無料のおすすめ</span>：役割・目的・制約を整えた頼み方と、メモの整理です。</li>
+<li><strong>スラッシュコマンド</strong>（無料版でも使えます）：「/推敲」「/事実のみ」「/3行」など。「/事実のみ」は、推測を避けてほしいときに、続けて送れます。</li>
+</ul>
+<p>自分のプロンプトの保存は、有料の機能です。はじめの14日間は、全機能を無料で試せます（カードの登録は不要です）。お試しのあとは、無料版で使い続けることもできます（<a href="free-trial-plans.html">無料版と有料プランの違い</a>）。</p>
+<div class="note">書いたプロンプトや、入力した内容は、LB AI Prompt side bar の弊社のサーバーには送られず、弊社からは見えません。⚡ で入れた内容は、送り先のAIのサービスに渡ります。個人情報や社外秘の情報をAIに入れるときは、会社や学校のルールと、そのサービスの規約に沿って、伏せてから入れてください。</div>
+<h2 id="other">ほかのAIとの使い分け</h2>
+<p>ウェブの最新情報を出典つきで調べたいときは、Perplexityのような、検索が中心のAI。複数の資料を入れて、出典つきで答えを返してほしいときは、NotebookLM。幅広く、まず何でも相談したいときは、<a href="ai-zukan-chatgpt.html">ChatGPT</a>。それぞれに得意な形があります。同じ指示を2つのAIに入れて、読み比べてみてください。</p>
+<h2 id="next">あわせて読む</h2>
+<ul>
+<li><a href="ai-zukan-guide.html">生成AIの特徴と使い分け一覧</a>：22のAIを、用途別に比べる入口</li>
+<li><a href="ai-zukan-chatgpt.html">ChatGPTとは？特徴・できること・頼み方のコツ</a></li>
+<li>NotebookLMとは？資料をもとに答えるAI</li>
+<li><a href="ask-ai-to-proofread-your-writing.html">AIに文章を添削・推敲してもらう頼み方</a></li>
+<li><a href="how-to-ask-ai-to-summarize-long-text.html">長い文章をAIに要約させる頼み方</a></li>
+</ul>
+<p>確認：2026年10月</p>
+
+<aside class="cta-box">
+  <h2>選んで、整えて、いつものAIへ。</h2>
+  <p>LB AI Prompt side bar は、目的別のプロンプトを選んで、選択肢や空欄で整えて、ワンクリックでAIの入力欄に入れるための、Chrome のサイドパネルです。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+  <a class="btn btn-lg" href="../#how">くわしく見る</a>
+</aside>
+
+<div class="related">
+  <h2>あわせて読みたい</h2>
+  <div class="related-list">
+<a href="ask-ai-to-proofread-your-writing.html">AIに文章を添削・推敲してもらう頼み方：辛口で直してもらうときのコツ</a>
+<a href="how-to-ask-ai-to-summarize-long-text.html">長い文章をAIに要約させるプロンプト：字数・読者・用途の決め方</a>
+<a href="reduce-ai-hallucinations-prompts.html">AIの間違い（ハルシネーション）を減らす頼み方：出典・根拠・「分からない」を言わせる</a>
+<a href="chatgpt-claude-gemini-how-to-choose.html">ChatGPT・Claude・Gemini の使い分け：「どれが良いか」ではなく「何を頼むか」で選ぶ</a>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../"><img src="../img/logo256.png" width="36" height="36" alt=""><span class="brand-name">AI Prompt <span>side bar</span></span></a>
+        <p>Liquid Block Inc.<br>株式会社リキッドブロック</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <a href="https://www.liquid-block.com/video-pool">Video Pool</a>
+        <a href="https://tablayers.liquid-block.com/">LB TAB Layers</a>
+        <a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://www.liquid-block.com/company">会社概要</a>
+        <a href="./">ブログ</a>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="../refund.html">返金・解約について</a>
+        <a href="mailto:info@liquid-block.com">お問い合わせ</a>
+      </div>
+    </div>
+    <p class="foot-note">ChatGPT・Claude・Gemini などの名称は、各社の商標です。本拡張機能は、各社とは関係のない、独立した製品です。</p>
+    <p class="foot-copy">© 2026 Liquid Block Inc.</p>
+  </div>
+</footer>
+
+<script src="../site.js" defer></script>
+</body>
+</html>
