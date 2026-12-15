@@ -99,6 +99,7 @@
 - [生成AIの特徴と使い分け一覧：用途から選ぶ、全22のAIの比べ方【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-guide.html): 生成AIが多すぎて選べない人へ。文章・調べもの、画像、動画、3D・アプリ作りの4つの用途に分けて、22のAIを1〜2行で紹介します。頼むことから選ぶ型、よくある間違い、無料で試すときの注意もまとめました。
 - [ChatGPTとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-chatgpt.html): ChatGPTは、文章づくり・調べ・相談など、幅広く使える対話型のAIです。公式の説明で確かめた特徴、仕事と暮らしの使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html): Claudeは、Anthropicが開発した対話型のAIです。公式の説明で確かめた特徴、長い文章や資料を扱う使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
+- [Geminiとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-gemini.html): Geminiは、Googleの対話型のAIです。公式の説明で確かめた特徴、長い資料の要約や学習・企画づくりの使い道、頼み方の悪い例と良い例、Gemの考え方、LB AI Prompt side bar からの入れ方をまとめました。
 
 ## Blog (Japanese): 仕事術
 
