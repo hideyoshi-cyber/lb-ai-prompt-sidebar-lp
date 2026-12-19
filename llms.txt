@@ -103,6 +103,7 @@
 - [NotebookLMとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-notebooklm.html): NotebookLMは、自分で入れた資料をもとに答える、Googleの調べもの・整理のAIです。公式の説明で確かめた特徴、使い道、質問の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Perplexityとは？特徴・できること・出典つきで調べるコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-perplexity.html): Perplexityは、ウェブを検索して、出典つきで答える「答えが返ってくる検索」のAIです。公式の説明で確かめた特徴、調べものの使い道、質問の悪い例と良い例、出典の確かめ方、LB AI Prompt side bar からの入れ方をまとめました。
 - [Google AI Studioとは？特徴・できること・使い方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-ai-studio.html): Google AI Studioは、Googleの開発者向けの場で、プロンプトを試したり、アプリをつくったりできます。公式の説明で確かめた特徴、使い道、システム指示の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
+- [Midjourneyとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-midjourney.html): Midjourneyは、文章から画像を作る画像生成AIです。公式の案内で確かめた特徴と、向いている使い道、短く書いて雰囲気を伝える頼み方のコツ、LB AI Prompt side bar からの入れ方をまとめました。
 
 ## Blog (Japanese): 仕事術
 
