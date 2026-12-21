@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ｜LB AI Prompt side bar</title>
+<meta name="description" content="バージョン1.5.0では、画面を上下に詰め、はじめは少ない機能から始まるようにしました。開いているAIに向くコマンドが先に並び、最近使ったコマンドや自分の型もすぐ呼び出せます。日本語では、各AIの公式のスキルを紹介する「スキル棚」も加えました。">
+<link rel="canonical" href="https://aipromptbar.liquid-block.com/blog/version-1-5-whats-new.html">
+<meta name="theme-color" content="#0b0711">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LB AI Prompt side bar">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ｜LB AI Prompt side bar">
+<meta property="og:description" content="バージョン1.5.0では、画面を上下に詰め、はじめは少ない機能から始まるようにしました。開いているAIに向くコマンドが先に並び、最近使ったコマンドや自分の型もすぐ呼び出せます。日本語では、各AIの公式のスキルを紹介する「スキル棚」も加えました。">
+<meta property="og:url" content="https://aipromptbar.liquid-block.com/blog/version-1-5-whats-new.html">
+<meta property="og:image" content="https://aipromptbar.liquid-block.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/logo256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../legal.css">
+<link rel="stylesheet" href="../blog.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ",
+ "description": "バージョン1.5.0では、画面を上下に詰め、はじめは少ない機能から始まるようにしました。開いているAIに向くコマンドが先に並び、最近使ったコマンドや自分の型もすぐ呼び出せます。日本語では、各AIの公式のスキルを紹介する「スキル棚」も加えました。",
+ "datePublished": "2026-12-21",
+ "dateModified": "2026-12-21",
+ "inLanguage": "ja",
+ "image": "https://aipromptbar.liquid-block.com/img/og.png",
+ "mainEntityOfPage": "https://aipromptbar.liquid-block.com/blog/version-1-5-whats-new.html",
+ "author": {
+  "@type": "Organization",
+  "name": "株式会社リキッドブロック（Liquid Block Inc.）",
+  "url": "https://www.liquid-block.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Liquid Block Inc.",
+  "url": "https://www.liquid-block.com",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aipromptbar.liquid-block.com/img/logo256.png"
+  }
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "LB AI Prompt side bar",
+  "url": "https://aipromptbar.liquid-block.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "LB AI Prompt side bar",
+   "item": "https://aipromptbar.liquid-block.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ブログ",
+   "item": "https://aipromptbar.liquid-block.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ",
+   "item": "https://aipromptbar.liquid-block.com/blog/version-1-5-whats-new.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.8 4.2 13.4h6.1l-1.4 8.8 10.9-12.6h-6.3z"/></symbol></svg>
+<header class="site-header scrolled" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="LB AI Prompt side bar（トップへ）">
+      <img src="../img/logo256.png" width="36" height="36" alt="">
+      <span class="brand-name">AI Prompt <span>side bar</span></span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="../#how">使い方</a>
+      <a href="../#features">機能</a>
+      <a href="../#commands">コマンド</a>
+      <a href="../#privacy">プライバシー</a>
+      <a href="../#pricing">料金</a>
+      <a href="../#faq">FAQ</a>
+      <a href="./">ブログ</a>
+      <details class="lang-menu"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>JA</summary><div class="lang-list"><a href="../" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a></div></details>
+    </nav>
+    <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/eilgmkiljehjhpdienfpahaogneahmeh?hl=ja" target="_blank" rel="noopener" aria-label="Chromeに追加（Chrome ウェブストアが開きます）">Chromeに追加<small>無料</small></a>
+  </div>
+</header>
+
+<section class="post-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap legal-wrap">
+    <p class="eyebrow">ブログ</p>
+    <h1>LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ</h1>
+    <div class="post-meta">
+      <span class="post-tag">お知らせ</span>
+      <span><time datetime="2026-12-21">2026年12月21日</time></span>
+      <span>読む時間：約5分</span>
+    </div>
+  </div>
+</section>
+
+<main class="legal article" id="content">
+<div class="wrap legal-wrap">
+<p class="post-lead">LB AI Prompt side bar を<strong>バージョン1.5.0</strong>に更新しました。今回は、機能を増やすことよりも、<strong>はじめて使う人が迷わないこと</strong>と、<strong>使うほど自分の道具になること</strong>を大事にしました。この記事では、何が変わったのかを、画面の順にまとめます。前から使っている方の画面は、基本的にそのままです。</p>
+<nav class="toc" aria-label="目次"><b>CONTENTS</b>
+<ol>
+<li><a href="#summary">ひとことで言うと</a></li>
+<li><a href="#compact">画面がすっきりした</a></li>
+<li><a href="#start">はじめは少なく、慣れたら増える</a></li>
+<li><a href="#match">開いているAIに合わせて並ぶ</a></li>
+<li><a href="#mine">自分の型が育つ</a></li>
+<li><a href="#skills">スキル棚（日本語のみ）</a></li>
+<li><a href="#fix">直したこと</a></li>
+<li><a href="#update">更新のしかた</a></li>
+<li><a href="#next">あわせて読む</a></li>
+</ol></nav>
+<h2 id="summary">ひとことで言うと</h2>
+<table>
+<tr><th>変わったこと</th><th>できるようになったこと</th></tr>
+<tr><td>画面を上下に詰めた</td><td>同じ画面に、前の2倍以上のコマンドが並ぶ</td></tr>
+<tr><td>はじめは少なく</td><td>検索・タブ・⚡挿入だけの画面から始められる</td></tr>
+<tr><td>開いているAIに合わせる</td><td>そのAIに向くコマンドが先に並ぶ（◎の印）</td></tr>
+<tr><td>最近使った・自分のコマンド</td><td>前に使った文や、整えた文を、すぐ呼び出せる</td></tr>
+<tr><td>スキル棚</td><td>各AIに足して使える公式の道具を、入れ方と一緒に紹介</td></tr>
+</table>
+<h2 id="compact">画面がすっきりした</h2>
+<p>サイドパネルの上の部分を、高さ約365pxから約185pxに詰めました。一覧のカードも1行にしたので、<strong>同じ画面に入るコマンドが2倍以上</strong>になりました。フルHDのモニターなら、カードを開いても、スクロールせずに「挿入」を押せます。</p>
+<p>姉妹の拡張機能 LB TAB Layers と同じ考え方で、細い1行を重ねて、一覧に場所をゆずる作りです。</p>
+<p>カードの手触りも直しました。カードを開いても名前と最初の入力が見え、長いカードの途中でも1回で閉じられます。Escキーでも閉じます。</p>
+<h2 id="start">はじめは少なく、慣れたら増える</h2>
+<p>AIの拡張機能は、入れたあとに画面のボタンの多さで迷い、そのまま使わなくなることがよくあります。そこで、<strong>新しく入れた方は、検索・タブ・カード・⚡挿入だけの画面から始まる</strong>ようにしました。</p>
+<ul>
+<li>最初に<strong>「何に使いますか？」</strong>（映像・画像、仕事の文章、日常、学生など）を選ぶと、合うタブだけが出ます。</li>
+<li>ニュース・メモ帳・/コマンド・「AIを使いこなすセオリー」などは、<strong>「表示する機能を選ぶ」</strong>からいつでも出せます。使っていくと、1つずつ案内が出ます。</li>
+<li>画面の案内（ツアー）は、18手順から9手順に短くしました。</li>
+</ul>
+<div class="note">前から使っている方の画面は変わりません（全部の機能が出たままです）。</div>
+<h2 id="match">開いているAIに合わせて並ぶ</h2>
+<p>今開いているAIに向くコマンドが、一覧の先に並ぶようになりました。<strong>動画のAIを開けば動画のコマンド、ChatGPT なら文章のコマンド</strong>が先に来ます。向くものには ◎ の印が付きます。</p>
+<p>今のタブがそのAIに向かないときは、向くタブへの近道が1行で出ます。AIごとの使い方のコツも1行で出ます（たとえば Midjourney なら、標準のバージョンのことなど）。</p>
+<h2 id="mine">自分の型が育つ</h2>
+<ul>
+<li><strong>🕘 最近使った</strong>：前に使ったコマンドが、一覧の上に1行で出ます。</li>
+<li><strong>📌 自分のコマンドにする</strong>：開いたカードで整えた文を、自分のコマンドとして保存できます（有料の機能です。はじめの14日間は無料で試せます）。</li>
+<li><strong>選んだ所を空欄にする</strong>：編集の画面で文の一部を選ぶと、そこを空欄 <code>{{名前}}</code> にできます。空欄の名前は日本語でも大丈夫です（例：<code>{{会社名}}</code>）。</li>
+</ul>
+<p>空欄と選択肢の使い方は、<a href="adjust-variables-preview.html">選択肢と空欄で整える</a>にまとめています。</p>
+<h2 id="skills">スキル棚（日本語のみ）</h2>
+<p>ChatGPT・Claude・Gemini などには、AIに足して使う<strong>公式の道具（スキルなど）</strong>があります。でも、どこにあって、どう入れるのかは分かりにくいものです。</p>
+<p>そこで、編集部が選んだ<strong>おすすめ</strong>を、仕事・学ぶ・日常・映像/画像・開発の分類で並べる「🧰 スキル棚」を加えました。1枚ごとに、何ができるかの1行、入れ方の3行、公式ページを開くボタン、合うコマンドを探すボタンがあります。載せているのは、各社の公式のものだけです。</p>
+<h2 id="fix">直したこと</h2>
+<ul>
+<li><strong>Gemini Notebook（旧 NotebookLM）</strong>：名前と住所（URL）が変わったことで、⚡挿入が働いていませんでした。新しい住所に対応しました。くわしくは<a href="gemini-notebook-extension-not-working.html">Gemini Notebook で拡張機能が動かないときの確認</a>に書きました。</li>
+<li><strong>Gemini のタブ</strong>：Gem がスキルに替わったことに合わせて、「Gem / NotebookLM」のタブを「Gemini スキル / Notebook」に直しました。</li>
+<li><strong>Midjourney</strong>：コマンドを、いまの標準のバージョン（V9）に合わせました。</li>
+<li><strong>AIランチャー</strong>：開けるAIを増やし、27のサービスに対応しました。</li>
+<li>新しい文言を、英語・繁体字・韓国語・スペイン語・ポルトガル語・フランス語にも訳しました（スキル棚は日本語のみです）。</li>
+</ul>
+<h2 id="update">更新のしかた</h2>
+<p>Chrome の拡張機能は、ふつう自動で新しい版に更新されます。すぐに更新したいときは、<code>chrome://extensions</code> を開き、右上の「デベロッパーモード」をオンにして、「更新」を押してください。</p>
+<p>はじめて入れる方は、<a href="getting-started.html">はじめての使い方</a>からどうぞ。はじめの14日間は、全機能を無料で試せます（カードの登録は不要です）。<a href="free-trial-plans.html">無料版と有料プランの違い</a>もあわせてご覧ください。</p>
+<h2 id="next">あわせて読む</h2>
+<ul>
+<li><a href="getting-started.html">はじめての使い方</a></li>
+<li><a href="adjust-variables-preview.html">選択肢と空欄で整える</a></li>
+<li><a href="gemini-notebook-extension-not-working.html">Gemini Notebook（旧NotebookLM）で拡張機能が動かないときの確認</a></li>
+</ul>
+
+<aside class="cta-box">
+  <h2>選んで、整えて、いつものAIへ。</h2>
+  <p>LB AI Prompt side bar は、目的別のプロンプトを選んで、選択肢や空欄で整えて、ワンクリックでAIの入力欄に入れるための、Chrome のサイドパネルです。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+  <a class="btn btn-lg" href="../#how">くわしく見る</a>
+</aside>
+
+<div class="related">
+  <h2>あわせて読みたい</h2>
+  <div class="related-list">
+<a href="getting-started.html">はじめての使い方：3分でわかる「選ぶ・整える・挿入」</a>
+<a href="ai-launcher-guide.html">AIランチャーの使い方：いつものAIをワンクリックで開く</a>
+<a href="gemini-notebook-extension-not-working.html">Gemini Notebook（旧NotebookLM）で拡張機能が動かないときの確認：名前と住所が変わった影響</a>
+  </div>
+</div>
+<div class="related related-new">
+  <h2>新しい記事</h2>
+  <div class="related-list">
+<a href="ai-zukan-leonardo.html">Leonardo.aiとは？特徴・できること・プロンプトのコツ【AI図鑑】</a>
+<a href="ai-zukan-midjourney.html">Midjourneyとは？特徴・できること・プロンプトのコツ【AI図鑑】</a>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../"><img src="../img/logo256.png" width="36" height="36" alt=""><span class="brand-name">AI Prompt <span>side bar</span></span></a>
+        <p>Liquid Block Inc.<br>株式会社リキッドブロック</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <a href="https://www.liquid-block.com/video-pool">Video Pool</a>
+        <a href="https://tablayers.liquid-block.com/">LB TAB Layers</a>
+        <a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://www.liquid-block.com/company">会社概要</a>
+        <a href="./">ブログ</a>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="../refund.html">返金・解約について</a>
+        <a href="mailto:info@liquid-block.com">お問い合わせ</a>
+      </div>
+    </div>
+    <p class="foot-note">ChatGPT・Claude・Gemini などの名称は、各社の商標です。本拡張機能は、各社とは関係のない、独立した製品です。</p>
+    <p class="foot-copy">© 2026 Liquid Block Inc.</p>
+  </div>
+</footer>
+
+<script src="../site.js" defer></script>
+</body>
+</html>

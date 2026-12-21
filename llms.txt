@@ -36,6 +36,8 @@
 - [複数のパソコンで同期する：暗号化のしくみと、4台までの使い方](https://aipromptbar.liquid-block.com/blog/sync-devices.html): 自分のプロンプトや★評価を、複数のパソコンで同じにする同期の使い方。データを暗号化して保存するしくみ、鍵をGoogleドライブに置く理由、台数の上限と外し方を説明します。
 - [無料版・14日のお試し・有料プランの違いと、解約・返金](https://aipromptbar.liquid-block.com/blog/free-trial-plans.html): 無料版でできること、14日間のお試し、月払い・年払いの違い、お試し中の年払いの特別価格、解約と返金の方法を、まとめて説明します。
 - [困ったときは：挿入できない・ログインできない・5台目で使えない](https://aipromptbar.liquid-block.com/blog/troubleshooting.html): LB AI Prompt side bar のよくある困りごとと、直し方。挿入しても入力欄に入らない、翻訳ができない、5台目のパソコンで使えない、ニュースが出ない、などを解説します。
+- [Gemini Notebook（旧NotebookLM）で拡張機能が動かないときの確認：名前と住所が変わった影響](https://aipromptbar.liquid-block.com/blog/gemini-notebook-extension-not-working.html): NotebookLM は「Gemini Notebook」に名前が変わり、住所も notebook.google.com に移りました。ブックマークは転送されますが、拡張機能は新しい住所を知らないと動かないことがあります。確かめる順番と、LB AI Prompt side bar での対応をまとめました。
+- [LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ](https://aipromptbar.liquid-block.com/blog/version-1-5-whats-new.html): バージョン1.5.0では、画面を上下に詰め、はじめは少ない機能から始まるようにしました。開いているAIに向くコマンドが先に並び、最近使ったコマンドや自分の型もすぐ呼び出せます。日本語では、各AIの公式のスキルを紹介する「スキル棚」も加えました。
 
 ## Blog (Japanese): コマンドの解説
 
@@ -45,7 +47,7 @@
 - [「学生・就活」タブ：レポート・就活・試験・学生生活の12コマンド](https://aipromptbar.liquid-block.com/blog/presets-student.html): 「学生・就活」タブの12のコマンドを解説します。レポートの構成づくりと添削、論文の読解、自己分析、ES、面接の練習、試験対策、AI家庭教師、連絡文面、企画書まで。AIの答えを、自分の言葉で仕上げるための使い方です。
 - [「万能・テキスト」タブ①：万能テンプレート・XMLタグ・逆質問・推敲・議事録・壁打ち](https://aipromptbar.liquid-block.com/blog/presets-text-basics.html): 「万能・テキスト」タブの基本のコマンドを解説します。3大AIの推奨をまとめた万能テンプレート、Claude向けのXMLタグ、逆質問ヒアリング、文章の推敲、議事録の抽出、多角的な壁打ち。
 - [「万能・テキスト」タブ②：要約・お詫び・英文メール・表計算・発想法・コード・ストーリー](https://aipromptbar.liquid-block.com/blog/presets-text-advanced.html): 「万能・テキスト」タブの応用のコマンドを解説します。エグゼクティブサマリー、お詫びとリカバリー提案、英文メール、関数・GAS・マクロ、オズボーンのチェックリスト、コードレビュー、ストーリー設計とキャラクター設定書。
-- [「Gem / NotebookLM」タブ：Gemの指示書づくりと改善ループ、NotebookLMの設定](https://aipromptbar.liquid-block.com/blog/presets-gem-notebooklm.html): 「Gem / NotebookLM」タブの8つのコマンドを解説します。Geminiの Gem の指示書の基本形、映像プロンプト作成アシスタント、テストと改善のループ、NotebookLM のチャット設定・音声解説・ソースの点検・比較表。
+- [「Gemini スキル / Notebook」タブ：スキルの指示づくりと改善ループ、Gemini Notebookの設定](https://aipromptbar.liquid-block.com/blog/presets-gem-notebooklm.html): 「Gemini スキル / Notebook」タブの8つのコマンドを解説します。Gemini のスキルの指示の基本形、映像プロンプト作成アシスタント、テストと改善のループ、Gemini Notebook（旧NotebookLM）のチャット設定・音声解説・ソースの点検・比較表。
 - [「ビジネス業務」タブ①：営業編（営業メール・お礼メール・リサーチ・提案書・ロールプレイ）](https://aipromptbar.liquid-block.com/blog/presets-biz-sales.html): 「ビジネス業務」タブの【営業】の6つのコマンドを解説します。営業メール、商談のお礼メール、企業リサーチと仮説、提案書の骨子、AIが顧客役のロールプレイ、想定質問と切り返し。
 - [「ビジネス業務」タブ②：総務・経理編（通達・FAQ・議事録・仕訳・予実・資金繰り）](https://aipromptbar.liquid-block.com/blog/presets-biz-ga-accounting.html): 「ビジネス業務」タブの【総務】【経理】の12のコマンドを解説します。社内通達、問い合わせFAQ、規程の改訂、議事録、イベント企画、手続きチェックリスト、仕訳の提案、予実の差、月次サマリー、資金繰り、経費精算。
 - [「ビジネス業務」タブ③：人事・マネージャー編（求人・面接・評価・1on1・フィードバック）](https://aipromptbar.liquid-block.com/blog/presets-biz-hr-manager.html): 「ビジネス業務」タブの【人事】【マネージャー】の12のコマンドを解説します。求人票、面接の質問と評価シート、評価コメント、選考結果の連絡、オンボーディング、人事FAQ、1on1、フィードバック、面談の練習、育成計画、会議のアジェンダ、優先順位。
@@ -90,7 +92,7 @@
 - [YouTubeサムネイルをAIで作る：文字の余白を先に決める、構図の考え方](https://aipromptbar.liquid-block.com/blog/youtube-thumbnail-with-ai-text-space-first.html): YouTubeのサムネイルを画像生成AIで作るときの考え方です。文字を入れる余白を先に決める理由、人物と文字の配置、背景の明るさ、文字をあとから入れる方法、小さく見て確かめる手順を、悪い例と良い例で説明します。
 - [ロゴ・3Dアイコンの素材をAIで作る：シリーズで揃える手順と、使う前の確認](https://aipromptbar.liquid-block.com/blog/make-logo-and-3d-icon-materials-with-ai.html): 画像生成AIで、ロゴやアイコンの素材を作るときの手順です。形を単純にする、背景を白にする、質感・視点・色をそろえてシリーズ化する、小さく表示して確かめる、商標と利用規約を確認する、までをまとめました。
 - [ChatGPT・Claude・Gemini の使い分け：「どれが良いか」ではなく「何を頼むか」で選ぶ](https://aipromptbar.liquid-block.com/blog/chatgpt-claude-gemini-how-to-choose.html): ChatGPT・Claude・Gemini の違いで迷う人へ。優劣ではなく、頼む内容で使い分ける考え方です。頼むことを6つに分ける表、よく聞く傾向、自分の依頼で試す手順、1つに絞るか複数使うかの決め方をまとめました。
-- [NotebookLM の使い方：資料を入れて質問する前の「下ごしらえ」](https://aipromptbar.liquid-block.com/blog/notebooklm-prepare-sources-before-asking.html): NotebookLM に資料を入れて質問するときの、下ごしらえの方法です。目的を1行で決める、資料を選ぶ、名前を整える、ログインが必要なページを本文にする、役割を設定する、質問の型まで、チェックリストでまとめました。
+- [Gemini Notebook（旧NotebookLM）の使い方：資料を入れて質問する前の「下ごしらえ」](https://aipromptbar.liquid-block.com/blog/notebooklm-prepare-sources-before-asking.html): NotebookLM に資料を入れて質問するときの、下ごしらえの方法です。目的を1行で決める、資料を選ぶ、名前を整える、ログインが必要なページを本文にする、役割を設定する、質問の型まで、チェックリストでまとめました。
 - [AI費用の考え方：無料で足りる人、有料が要る人の見分け方](https://aipromptbar.liquid-block.com/blog/ai-cost-free-or-paid-how-to-decide.html): 生成AIは、無料のままで足りるのか、有料にするべきか。使う頻度・資料の量・仕事での利用などの質問表、1か月の記録の取り方、サブスクの棚卸し、LB AI Prompt side bar の無料版・お試し・有料の整理をまとめました。
 - [プロンプトのテンプレートを、チームで共有するには：ひな形・名前・更新のルール](https://aipromptbar.liquid-block.com/blog/share-prompt-templates-in-your-team.html): チームでプロンプトのテンプレートを共有する方法です。共有する5つの中身、ひな形、名前の付け方、版と更新日の管理、月1回の見直し、入れてはいけない情報、LB AI Prompt side bar でのバックアップと案件セットの使い方をまとめました。
 
@@ -99,8 +101,8 @@
 - [生成AIの特徴と使い分け一覧：用途から選ぶ、全22のAIの比べ方【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-guide.html): 生成AIが多すぎて選べない人へ。文章・調べもの、画像、動画、3D・アプリ作りの4つの用途に分けて、22のAIを1〜2行で紹介します。頼むことから選ぶ型、よくある間違い、無料で試すときの注意もまとめました。
 - [ChatGPTとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-chatgpt.html): ChatGPTは、文章づくり・調べ・相談など、幅広く使える対話型のAIです。公式の説明で確かめた特徴、仕事と暮らしの使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Claudeとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-claude.html): Claudeは、Anthropicが開発した対話型のAIです。公式の説明で確かめた特徴、長い文章や資料を扱う使い道、頼み方の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
-- [Geminiとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-gemini.html): Geminiは、Googleの対話型のAIです。公式の説明で確かめた特徴、長い資料の要約や学習・企画づくりの使い道、頼み方の悪い例と良い例、Gemの考え方、LB AI Prompt side bar からの入れ方をまとめました。
-- [NotebookLMとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-notebooklm.html): NotebookLMは、自分で入れた資料をもとに答える、Googleの調べもの・整理のAIです。公式の説明で確かめた特徴、使い道、質問の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
+- [Geminiとは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-gemini.html): Geminiは、Googleの対話型のAIです。公式の説明で確かめた特徴、長い資料の要約や学習・企画づくりの使い道、頼み方の悪い例と良い例、スキルの考え方、LB AI Prompt side bar からの入れ方をまとめました。
+- [Gemini Notebook（旧NotebookLM）とは？特徴・できること・頼み方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-notebooklm.html): NotebookLMは、自分で入れた資料をもとに答える、Googleの調べもの・整理のAIです。公式の説明で確かめた特徴、使い道、質問の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Perplexityとは？特徴・できること・出典つきで調べるコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-perplexity.html): Perplexityは、ウェブを検索して、出典つきで答える「答えが返ってくる検索」のAIです。公式の説明で確かめた特徴、調べものの使い道、質問の悪い例と良い例、出典の確かめ方、LB AI Prompt side bar からの入れ方をまとめました。
 - [Google AI Studioとは？特徴・できること・使い方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-ai-studio.html): Google AI Studioは、Googleの開発者向けの場で、プロンプトを試したり、アプリをつくったりできます。公式の説明で確かめた特徴、使い道、システム指示の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Midjourneyとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-midjourney.html): Midjourneyは、文章から画像を作る画像生成AIです。公式の案内で確かめた特徴と、向いている使い道、短く書いて雰囲気を伝える頼み方のコツ、LB AI Prompt side bar からの入れ方をまとめました。

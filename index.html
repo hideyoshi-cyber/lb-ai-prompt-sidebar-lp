@@ -221,10 +221,10 @@
   <p class="ais-label">いつものAIで、そのまま使えます</p>
   <div class="marquee" aria-hidden="true">
     <ul class="marquee-track">
-      <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>NotebookLM</li><li>AI Studio</li><li>Perplexity</li><li>Kling</li><li>Runway</li><li>Luma</li><li>Hailuo</li><li>Pika</li><li>PixVerse</li><li>Sora</li><li>Higgsfield</li><li>Midjourney</li><li>Leonardo</li><li>Ideogram</li><li>Recraft</li><li>Tripo</li><li>v0</li><li>Bolt</li><li>Lovable</li>
+      <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Gemini Notebook</li><li>AI Studio</li><li>Perplexity</li><li>Kling</li><li>Runway</li><li>Luma</li><li>Hailuo</li><li>Pika</li><li>PixVerse</li><li>Sora</li><li>Higgsfield</li><li>Midjourney</li><li>Leonardo</li><li>Ideogram</li><li>Recraft</li><li>Tripo</li><li>v0</li><li>Bolt</li><li>Lovable</li>
     </ul>
   </div>
-  <p class="sr-only">対応：ChatGPT、Claude、Gemini、NotebookLM、AI Studio、Perplexity、Kling、Runway、Luma、Hailuo、Pika、PixVerse、Sora、Higgsfield、Midjourney、Leonardo、Ideogram、Recraft、Tripo、v0、Bolt、Lovable</p>
+  <p class="sr-only">対応：ChatGPT、Claude、Gemini、Gemini Notebook、AI Studio、Perplexity、Kling、Runway、Luma、Hailuo、Pika、PixVerse、Sora、Higgsfield、Midjourney、Leonardo、Ideogram、Recraft、Tripo、v0、Bolt、Lovable</p>
 </section>
 
 <!-- ============ 困りごと ============ -->
@@ -329,7 +329,7 @@
           <tr>
             <th scope="col"><span class="sr-only">比べる点</span></th>
             <th scope="col">メモ帳から<br>切り貼り</th>
-            <th scope="col">AIごとの<br>保存機能<small>GPTs・Gem など</small></th>
+            <th scope="col">AIごとの<br>保存機能<small>スキル など</small></th>
             <th scope="col" class="cmp-us">LB AI Prompt<br>side bar</th>
           </tr>
         </thead>
@@ -492,7 +492,7 @@
 <button type="button" role="tab" id="cat-t-exec" aria-controls="cat-exec" aria-selected="false" tabindex="-1">経営<small>22</small></button>
 <button type="button" role="tab" id="cat-t-trade" aria-controls="cat-trade" aria-selected="false" tabindex="-1">投資・トレード<small>12</small></button>
 <button type="button" role="tab" id="cat-t-prepro" aria-controls="cat-prepro" aria-selected="false" tabindex="-1">🎬 プリプロ<small>13</small></button>
-<button type="button" role="tab" id="cat-t-gem" aria-controls="cat-gem" aria-selected="false" tabindex="-1">Gem / NotebookLM<small>8</small></button>
+<button type="button" role="tab" id="cat-t-gem" aria-controls="cat-gem" aria-selected="false" tabindex="-1">Gemini スキル / Notebook<small>8</small></button>
 <button type="button" role="tab" id="cat-t-dev" aria-controls="cat-dev" aria-selected="false" tabindex="-1">開発・Web/アプリ<small>10</small></button>
 <button type="button" role="tab" id="cat-t-graphic" aria-controls="cat-graphic" aria-selected="false" tabindex="-1">素材・デザイン<small>24</small></button>
 <button type="button" role="tab" id="cat-t-t2i" aria-controls="cat-t2i" aria-selected="false" tabindex="-1">T2I (画像)<small>28</small></button>
@@ -703,16 +703,16 @@
 </div>
 <div class="cat-panel" role="tabpanel" id="cat-gem" aria-labelledby="cat-t-gem" data-hide>
 <ul class="cat-list">
-<li><span class="cat-tag">Gem</span><b>指示書の基本形（役割・目的・回答のしかた）</b><em class="cat-free">無料版でも</em><span class="cat-desc">Gemの編集画面の「指示」欄に貼る基本形。選択肢を選び、空欄を埋めるだけで骨組みができます。まずこれで作り、下の「改善ループ」で育てます。</span></li>
-<li><span class="cat-tag">Gem</span><b>映像プロンプト作成アシスタント（I2V / T2V）</b><span class="cat-desc">日本語の演出意図を、動画生成AI向けの英語プロンプトに変換するGemの指示。リキッドブロックの制作フロー（静止画→動画化）向け。</span></li>
-<li><span class="cat-tag">Gem</span><b>改善ループ①：テスト質問を作らせる</b><span class="cat-desc">Geminiの通常チャットに貼って使います。今のGemの指示を貼ると、意図どおり動くか確かめるためのテスト質問を作ってくれます。出てきた質問をGemに投げて、結果を確認します。</span></li>
-<li><span class="cat-tag">Gem</span><b>改善ループ②：うまくいかなかった例から指示を直す</b><em class="cat-free">無料版でも</em><span class="cat-desc">Gemが期待どおりに答えなかったときに、Geminiの通常チャットに貼って使います。原因の分析と、修正版の指示全文が返ってくるので、Gemの指示を差し替えて再テストします。</span></li>
-<li><span class="cat-tag">NotebookLM</span><b>チャットの役割・回答スタイルの設定</b><em class="cat-free">無料版でも</em><span class="cat-desc">NotebookLMのチャット設定（会話のカスタマイズ）に入れる指示です。ノートブックごとに役割を決めておくと、回答の質がそろいます。</span></li>
-<li><span class="cat-tag">NotebookLM</span><b>音声解説（Audio Overview）のカスタマイズ</b><em class="cat-free">無料版でも</em><span class="cat-desc">音声解説を作るときの「カスタマイズ」欄に入れる指示です。聞き手と焦点を決めると、社内共有に使いやすい解説になります。</span></li>
-<li><span class="cat-tag">NotebookLM</span><b>ソースの不足・食い違いを洗い出す</b><span class="cat-desc">ノートブックを育てるための確認用プロンプト。チャットに貼ると、足りない資料や矛盾が分かり、次に追加すべきソースを判断できます。</span></li>
-<li><span class="cat-tag">NotebookLM</span><b>比較表・ブリーフィング資料を作る</b><span class="cat-desc">集めた記事や資料から、会議でそのまま使える比較表と要約を作ります。RSSニュースの「📚 NotebookLM用にURLをコピー」で記事を入れたあとに使うと便利です。</span></li>
+<li><span class="cat-tag">スキル</span><b>指示書の基本形（役割・目的・回答のしかた）</b><em class="cat-free">無料版でも</em><span class="cat-desc">スキルの「指示」欄に貼る基本形。選択肢を選び、空欄を埋めるだけで骨組みができます。まずこれで作り、下の「改善ループ」で育てます。</span></li>
+<li><span class="cat-tag">スキル</span><b>映像プロンプト作成アシスタント（I2V / T2V）</b><span class="cat-desc">日本語の演出意図を、動画生成AI向けの英語プロンプトに変換するスキルの指示。リキッドブロックの制作フロー（静止画→動画化）向け。</span></li>
+<li><span class="cat-tag">スキル</span><b>改善ループ①：テスト質問を作らせる</b><span class="cat-desc">Geminiの通常チャットに貼って使います。今のスキルの指示を貼ると、意図どおり動くか確かめるためのテスト質問を作ってくれます。出てきた質問をスキルに投げて、結果を確認します。</span></li>
+<li><span class="cat-tag">スキル</span><b>改善ループ②：うまくいかなかった例から指示を直す</b><em class="cat-free">無料版でも</em><span class="cat-desc">スキルが期待どおりに答えなかったときに、Geminiの通常チャットに貼って使います。原因の分析と、修正版の指示全文が返ってくるので、スキルの指示を差し替えて再テストします。</span></li>
+<li><span class="cat-tag">Notebook</span><b>チャットの役割・回答スタイルの設定</b><em class="cat-free">無料版でも</em><span class="cat-desc">Gemini Notebook（旧NotebookLM）のチャット設定（会話のカスタマイズ）に入れる指示です。ノートブックごとに役割を決めておくと、回答の質がそろいます。</span></li>
+<li><span class="cat-tag">Notebook</span><b>音声解説（Audio Overview）のカスタマイズ</b><em class="cat-free">無料版でも</em><span class="cat-desc">音声解説を作るときの「カスタマイズ」欄に入れる指示です。聞き手と焦点を決めると、社内共有に使いやすい解説になります。</span></li>
+<li><span class="cat-tag">Notebook</span><b>ソースの不足・食い違いを洗い出す</b><span class="cat-desc">ノートブックを育てるための確認用プロンプト。チャットに貼ると、足りない資料や矛盾が分かり、次に追加すべきソースを判断できます。</span></li>
+<li><span class="cat-tag">Notebook</span><b>比較表・ブリーフィング資料を作る</b><span class="cat-desc">集めた記事や資料から、会議でそのまま使える比較表と要約を作ります。RSSニュースの「📚 Gemini Notebook用にURLをコピー」で記事を入れたあとに使うと便利です。</span></li>
 </ul>
-<a class="cat-more" href="blog/presets-gem-notebooklm.html">「Gem / NotebookLM」のコマンドの解説を読む</a>
+<a class="cat-more" href="blog/presets-gem-notebooklm.html">「Gemini スキル / Notebook」のコマンドの解説を読む</a>
 </div>
 <div class="cat-panel" role="tabpanel" id="cat-dev" aria-labelledby="cat-t-dev" data-hide>
 <ul class="cat-list">
@@ -1008,11 +1008,11 @@
     <h2>新しい記事</h2>
     <ul style="list-style:none;padding:0;margin:24px 0 16px">
       <li style="margin:0 0 10px"><a href="blog/ai-zukan-leonardo.html">Leonardo.aiとは？特徴・できること・プロンプトのコツ【AI図鑑】</a></li>
+      <li style="margin:0 0 10px"><a href="blog/gemini-notebook-extension-not-working.html">Gemini Notebook（旧NotebookLM）で拡張機能が動かないときの確認：名前と住所が変わった影響</a></li>
+      <li style="margin:0 0 10px"><a href="blog/version-1-5-whats-new.html">LB AI Prompt side bar 1.5 の新しいところ：はじめは少なく、開いているAIに合わせて並ぶ</a></li>
       <li style="margin:0 0 10px"><a href="blog/ai-zukan-midjourney.html">Midjourneyとは？特徴・できること・プロンプトのコツ【AI図鑑】</a></li>
       <li style="margin:0 0 10px"><a href="blog/ai-zukan-ai-studio.html">Google AI Studioとは？特徴・できること・使い方のコツ【AI図鑑】</a></li>
       <li style="margin:0 0 10px"><a href="blog/ai-zukan-perplexity.html">Perplexityとは？特徴・できること・出典つきで調べるコツ【AI図鑑】</a></li>
-      <li style="margin:0 0 10px"><a href="blog/ai-zukan-notebooklm.html">NotebookLMとは？特徴・できること・頼み方のコツ【AI図鑑】</a></li>
-      <li style="margin:0 0 10px"><a href="blog/ai-zukan-gemini.html">Geminiとは？特徴・できること・頼み方のコツ【AI図鑑】</a></li>
     </ul>
     <p><a href="blog/">ブログの一覧へ →</a></p>
   </div>
