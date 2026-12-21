@@ -107,6 +107,7 @@
 - [Google AI Studioとは？特徴・できること・使い方のコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-ai-studio.html): Google AI Studioは、Googleの開発者向けの場で、プロンプトを試したり、アプリをつくったりできます。公式の説明で確かめた特徴、使い道、システム指示の悪い例と良い例、LB AI Prompt side bar からの入れ方をまとめました。
 - [Midjourneyとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-midjourney.html): Midjourneyは、文章から画像を作る画像生成AIです。公式の案内で確かめた特徴と、向いている使い道、短く書いて雰囲気を伝える頼み方のコツ、LB AI Prompt side bar からの入れ方をまとめました。
 - [Leonardo.aiとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-leonardo.html): Leonardo.aiは、画像の生成・編集・動画づくりまでを、1つの場所で行えるAIサービスです。公式の案内で確かめた特徴と、使い道、参照画像を使った頼み方のコツ、LB AI Prompt side bar からの入れ方をまとめました。
+- [Ideogramとは？特徴・できること・文字入り画像のプロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-ideogram.html): Ideogramは、画像の中の文字（タイポグラフィ）の扱いを案内している画像生成AIです。公式のドキュメントで確かめた特徴と、文字を入れる頼み方のコツ（引用符・位置・短く）、LB AI Prompt side bar からの入れ方をまとめました。
 
 ## Blog (Japanese): 仕事術
 
