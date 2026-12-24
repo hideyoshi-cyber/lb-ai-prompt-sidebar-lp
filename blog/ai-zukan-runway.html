@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】｜LB AI Prompt side bar</title>
+<meta name="description" content="動画生成AI「Runway」の特徴を、公式サイトで確かめた範囲でまとめました。動画・画像・音声を、ひとつの作業場でつくって編集する考え方と、カットのつなぎを意識した頼み方を、悪い例と良い例で紹介します。">
+<link rel="canonical" href="https://aipromptbar.liquid-block.com/blog/ai-zukan-runway.html">
+<meta name="theme-color" content="#0b0711">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LB AI Prompt side bar">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】｜LB AI Prompt side bar">
+<meta property="og:description" content="動画生成AI「Runway」の特徴を、公式サイトで確かめた範囲でまとめました。動画・画像・音声を、ひとつの作業場でつくって編集する考え方と、カットのつなぎを意識した頼み方を、悪い例と良い例で紹介します。">
+<meta property="og:url" content="https://aipromptbar.liquid-block.com/blog/ai-zukan-runway.html">
+<meta property="og:image" content="https://aipromptbar.liquid-block.com/img/blog/ai-zukan-runway-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/logo256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../legal.css">
+<link rel="stylesheet" href="../blog.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】",
+ "description": "動画生成AI「Runway」の特徴を、公式サイトで確かめた範囲でまとめました。動画・画像・音声を、ひとつの作業場でつくって編集する考え方と、カットのつなぎを意識した頼み方を、悪い例と良い例で紹介します。",
+ "datePublished": "2026-12-25",
+ "dateModified": "2026-12-25",
+ "inLanguage": "ja",
+ "image": "https://aipromptbar.liquid-block.com/img/blog/ai-zukan-runway-og.jpg",
+ "mainEntityOfPage": "https://aipromptbar.liquid-block.com/blog/ai-zukan-runway.html",
+ "author": {
+  "@type": "Organization",
+  "name": "株式会社リキッドブロック（Liquid Block Inc.）",
+  "url": "https://www.liquid-block.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Liquid Block Inc.",
+  "url": "https://www.liquid-block.com",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aipromptbar.liquid-block.com/img/logo256.png"
+  }
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "LB AI Prompt side bar",
+  "url": "https://aipromptbar.liquid-block.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "LB AI Prompt side bar",
+   "item": "https://aipromptbar.liquid-block.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ブログ",
+   "item": "https://aipromptbar.liquid-block.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】",
+   "item": "https://aipromptbar.liquid-block.com/blog/ai-zukan-runway.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.8 4.2 13.4h6.1l-1.4 8.8 10.9-12.6h-6.3z"/></symbol></svg>
+<header class="site-header scrolled" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="LB AI Prompt side bar（トップへ）">
+      <img src="../img/logo256.png" width="36" height="36" alt="">
+      <span class="brand-name">AI Prompt <span>side bar</span></span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="../#how">使い方</a>
+      <a href="../#features">機能</a>
+      <a href="../#commands">コマンド</a>
+      <a href="../#privacy">プライバシー</a>
+      <a href="../#pricing">料金</a>
+      <a href="../#faq">FAQ</a>
+      <a href="./">ブログ</a>
+      <details class="lang-menu"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>JA</summary><div class="lang-list"><a href="../" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a></div></details>
+    </nav>
+    <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/eilgmkiljehjhpdienfpahaogneahmeh?hl=ja" target="_blank" rel="noopener" aria-label="Chromeに追加（Chrome ウェブストアが開きます）">Chromeに追加<small>無料</small></a>
+  </div>
+</header>
+
+<section class="post-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap legal-wrap">
+    <p class="eyebrow">ブログ</p>
+    <h1>Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】</h1>
+    <div class="post-meta">
+      <span class="post-tag">AI図鑑</span>
+      <span><time datetime="2026-12-25">2026年12月25日</time></span>
+      <span>読む時間：約8分</span>
+    </div>
+  </div>
+</section>
+
+<main class="legal article" id="content">
+<div class="wrap legal-wrap">
+<figure class="post-cover"><img src="../img/blog/ai-zukan-runway.webp" width="1344" height="756" alt="Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】のイメージ" fetchpriority="high"></figure>
+<p class="post-lead">Runway は、動画をつくるだけでなく、編集まで同じ場所で進められる、と聞きます。では、頼み方は、ほかの動画AIと何が違うのでしょうか。公式サイトで確かめた特徴と、「あとで編集する」ことを前提にした頼み方のコツを紹介します。</p>
+<nav class="toc" aria-label="目次"><b>CONTENTS</b>
+<ol>
+<li><a href="#summary">3秒でわかる</a></li>
+<li><a href="#features">主な特徴とできること</a></li>
+<li><a href="#uses">使い道の例</a></li>
+<li><a href="#tips">頼み方のコツ</a></li>
+<li><a href="#fix">うまくいかないときの直し方</a></li>
+<li><a href="#tool">LB AI Prompt side bar での使い方</a></li>
+<li><a href="#caution">使う前の注意</a></li>
+<li><a href="#next">あわせて読む</a></li>
+</ol></nav>
+<div class="note">この記事は2026年10月時点の公式の案内をもとに書いています。料金や機能は変わることがあるので、最新の情報は公式サイトで確認してください。</div>
+<h2 id="summary">3秒でわかる：Runway</h2>
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>開発元</td><td>Runway（同名の企業）</td></tr>
+<tr><td>種類</td><td>動画・画像・音声を、ひとつの作業場でつくって編集する、クラウドの制作ツール（公式の案内）。</td></tr>
+<tr><td>得意な傾向</td><td>生成したあとの編集まで含めた、制作の流れの中で使うこと。パソコンのブラウザのほか、iPhone と Android のアプリもあります。</td></tr>
+<tr><td>苦手・注意</td><td>機能が広いぶん、最初は、どこから触ればよいか迷いがちです。はじめは1カットだけ、つくって試すのがおすすめです。</td></tr>
+<tr><td>向いている人</td><td>動画を、つくって終わりではなく、つないで仕上げたい人。チームで制作する人。</td></tr>
+<tr><td>公式サイト</td><td><a href="https://app.runwayml.com/" target="_blank" rel="noopener">Runway 公式サイト</a></td></tr>
+</table>
+<h2 id="features">主な特徴とできること</h2>
+<p>公式サイトの説明で確かめた特徴を、3つに絞って紹介します。</p>
+<h3>動画・画像・音声を、ひとつの作業場で</h3>
+<p>公式サイトでは、「Runway Creative」を、動画・画像・音声を生成して編集できる、クラウド型の制作プラットフォームとして紹介しています。個人からチームまで使える、とあります。</p>
+<h3>スマホのアプリでも使える</h3>
+<p>公式サイトには、iPhone 向けと Android 向けのアプリの案内があります。外出先で、思いついた映像を試す、といった使い方ができます。</p>
+<h3>API と、企業向けの提供</h3>
+<p>開発者向けには、Runway のモデルを自分のサービスに組み込める「Runway Dev」（API）があります。企業向けの案内もあります。個人が使うときには関係が薄いですが、仕事で使うときの、選択肢の広さが分かります。</p>
+<h2 id="uses">使い道の例</h2>
+<p>生成と編集を同じ場所で行える、という特徴を生かした使い道を、3つあげます。</p>
+<h3>SNS用の、短い動画のつなぎ</h3>
+<p>1カットずつ生成して、つないで、1本の短い動画に仕上げます。カットの前後のつながりを、先に考えておくと、編集が楽になります。</p>
+<h3>企画のプレゼン用の、動くイメージ</h3>
+<p>静止画のイメージ案を、数秒の動画にして、提案の資料に入れます。言葉で伝えにくい「動き」が、伝わります。</p>
+<h3>広告の、素材づくり</h3>
+<p>商品の見せ場のカットを、いくつか生成して、あとから選んで組み合わせます。</p>
+<h2 id="tips">頼み方のコツ</h2>
+<p>Runway では、生成した動画を、あとから編集する流れになります。そのため、「つなぎやすいカット」を頼む意識が役に立ちます。</p>
+<h3>コツ1：1カットに、1つの動作と、1つのカメラの動き</h3>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例</div><pre>商品が、かっこよく回って、光って、最後にロゴが出る映像。</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例</div><pre>白い背景の上の、ガラスの香水びん。
+カメラは、びんの周りを、ゆっくり半周する。
+やわらかい光が、ガラスの縁をなぞる。
+動きは、それだけ。ロゴや文字は入れない。</pre></div><p>「回る」「光る」「ロゴが出る」を、1カットに詰めると、どれも中途半端になります。ロゴや文字は、あとから編集で足すほうが、きれいに仕上がります。</p>
+<h3>コツ2：始まりと終わりの状態を、書いておく</h3>
+<div class="prompt-box bad"><div class="prompt-box-label">悪い例</div><pre>街を歩く人の映像を、長めに。</pre></div><div class="prompt-box"><div class="prompt-box-label">良い例</div><pre>朝の駅前。通勤の人が、画面の右から左へ、歩いていく。
+カメラは固定。
+最初は、人が少ない。最後は、画面の中央が空く（次のカットにつなぎやすいように）。
+テロップを入れる余白を、画面の下に残す。</pre></div><p>最初と最後の状態が決まっていると、前後のカットにつなぎやすくなります。テロップの余白も、先に伝えておくと、編集で困りません。カメラの動きの言葉は、<a href="camera-work-terms-for-video-ai-prompts.html">カメラワーク用語の辞書</a>が使えます。</p>
+<h2 id="fix">うまくいかないときの直し方</h2>
+<p>つないだときに違和感があるときは、カットの前後の状態を見直します。</p>
+<ul>
+<li>前後で、人物の向きや位置が合わない：各カットの最初と最後の状態を、プロンプトに書き足す。</li>
+<li>文字がきれいに出ない：文字は生成に入れず、編集の段階で足す。</li>
+<li>動きが多すぎる：1カットの動作を1つに減らして、つくり直す。</li>
+</ul>
+<h2 id="tool">LB AI Prompt side bar での使い方</h2>
+<p>サイドパネルの上の AI ランチャーに、「Runway」のアイコンがあります。押すと、Runwayのサイトが開きます。開いたあと、プロンプトの「⚡ 挿入」を押すと、入力欄にそのまま入ります。ページの作りが変わって入らないときは、自動でコピーになるので、貼り付けてください。</p>
+<p>「向いているAI」の目印に Runway が入っているのは、「★ I2V Builder」「T2V (動画)」「V2V / Edit」の3つのタブです（目印は目安です）。Runway は、すでにある映像を変える使い方もできるので、V2V / Edit のタブが、とくに合います。無料のおすすめは、V2V が「ティール＆オレンジ」「セル画アニメ調変換」「銀残し・フィルム粒子」「3DCGアニメ調変換」です。有料のものには、「白黒フィルムノワール」「16mm 温かみフィルム」などがあります。I2V・T2V の無料のおすすめは、「基本カメラワーク」「ドリーズーム（めまい）」「自然な表情・人物変化」「ドラマチックな振り返り」（I2V）、「FPVドローン追走」「ドラマチックな振り返り」「ドローン広大空撮」「雨と超スローモーション」（T2V）です。</p>
+<p>自分で書いたプロンプトを保存して使い回すのは、有料の機能です。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+<div class="note">「無料のおすすめ」のコマンドは、無料版でずっと使えます。ほかのコマンドと、自分のプロンプトの保存は有料です。ただし、はじめの14日間は、すべての機能をカードの登録なしで試せます（<a href="free-trial-plans.html">無料版と有料プランの違い</a>）。</div>
+<div class="note">書いたプロンプトや、入力した内容は、LB AI Prompt side bar の弊社のサーバーには送られず、弊社からは見えません。⚡ で入れた内容は、送り先のAIのサービスに渡ります。個人情報や社外秘の情報、他人の写真をAIに入れるときは、会社や学校のルール、各サービスの規約に沿ってください。</div>
+<h2 id="caution">使う前の注意</h2>
+<p>Runway の料金・プラン・使えるモデル・動画の長さや画質・生成の回数・提供地域は、この記事には書きません。企業向けの案内や、期間限定の案内も、公式サイトで変わります。最新の内容は、公式サイトと利用規約で確認してください。</p>
+<div class="note">人物の写真を動かすときは、<strong>本人の同意</strong>が前提です。肖像権や著作権にも注意してください。他人の写真や、有名人に似せた画像は、使わないでください。作った動画を仕事や販売に使うときは、各サービスの利用規約で、商用利用ができるかを確かめてください（規約の中身は、サービスごとに違い、変わることもあります）。</div>
+<h2 id="next">あわせて読む</h2>
+<ul>
+<li><a href="ai-zukan-guide.html">生成AIの特徴と使い分け一覧</a>：動画・画像・文章・3D・アプリ作りのAIを、頼むことで選ぶための一覧。</li>
+<li><a href="image-to-video-ai-prompt-subtle-motion.html">画像から動画をつくるプロンプト：「動かしすぎない」指示の書き方</a>：動きの量の決め方。</li>
+<li><a href="camera-work-terms-for-video-ai-prompts.html">動画生成AIのカメラワーク用語</a>：カメラの動きを言葉にする辞書。</li>
+<li>Luma Dream Machine：元の映像を入れて、動きや光を変える使い方がある動画AI。</li>
+<li><a href="ai-zukan-kling.html">Kling AI</a>：構図・光・動きを、見出しで書き分ける動画AI。</li>
+</ul>
+<p>確認：2026年10月</p>
+
+<aside class="cta-box">
+  <h2>選んで、整えて、いつものAIへ。</h2>
+  <p>LB AI Prompt side bar は、目的別のプロンプトを選んで、選択肢や空欄で整えて、ワンクリックでAIの入力欄に入れるための、Chrome のサイドパネルです。はじめの14日間は、すべての機能を、カードの登録なしで試せます。</p>
+  <a class="btn btn-lg" href="../#how">くわしく見る</a>
+</aside>
+
+<div class="related">
+  <h2>あわせて読みたい</h2>
+  <div class="related-list">
+<a href="image-to-video-ai-prompt-subtle-motion.html">画像から動画をつくるプロンプト：静止画を「動かしすぎない」指示の書き方</a>
+<a href="camera-work-terms-for-video-ai-prompts.html">動画生成AI向け・カメラワークの言葉の辞典：パン、ドリー、オービットの違いと書き方</a>
+<a href="presets-i2v.html">「I2V Builder」タブ：静止画を動かす17のコマンド（カメラワーク・表情・環境）</a>
+<a href="ai-zukan-kling.html">Kling AIとは？特徴・できること・プロンプトのコツ【AI図鑑】</a>
+  </div>
+</div>
+<div class="related related-new">
+  <h2>新しい記事</h2>
+  <div class="related-list">
+<a href="ai-zukan-recraft.html">Recraftとは？特徴・できること・デザイン素材のプロンプトのコツ【AI図鑑】</a>
+<a href="ai-zukan-ideogram.html">Ideogramとは？特徴・できること・文字入り画像のプロンプトのコツ【AI図鑑】</a>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../"><img src="../img/logo256.png" width="36" height="36" alt=""><span class="brand-name">AI Prompt <span>side bar</span></span></a>
+        <p>Liquid Block Inc.<br>株式会社リキッドブロック</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <a href="https://www.liquid-block.com/video-pool">Video Pool</a>
+        <a href="https://tablayers.liquid-block.com/">LB TAB Layers</a>
+        <a href="https://gijimemorec.liquid-block.com/">議事メモレック</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://www.liquid-block.com/company">会社概要</a>
+        <a href="./">ブログ</a>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="../refund.html">返金・解約について</a>
+        <a href="mailto:info@liquid-block.com">お問い合わせ</a>
+      </div>
+    </div>
+    <p class="foot-note">ChatGPT・Claude・Gemini などの名称は、各社の商標です。本拡張機能は、各社とは関係のない、独立した製品です。</p>
+    <p class="foot-copy">© 2026 Liquid Block Inc.</p>
+  </div>
+</footer>
+
+<script src="../site.js" defer></script>
+</body>
+</html>

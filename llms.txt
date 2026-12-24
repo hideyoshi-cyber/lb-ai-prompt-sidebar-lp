@@ -110,6 +110,7 @@
 - [Ideogramとは？特徴・できること・文字入り画像のプロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-ideogram.html): Ideogramは、画像の中の文字（タイポグラフィ）の扱いを案内している画像生成AIです。公式のドキュメントで確かめた特徴と、文字を入れる頼み方のコツ（引用符・位置・短く）、LB AI Prompt side bar からの入れ方をまとめました。
 - [Recraftとは？特徴・できること・デザイン素材のプロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-recraft.html): Recraftは、画像生成に加えて、ベクター画像やデザイン素材づくりを案内している画像生成AIです。公式サイトで確かめた特徴と、ロゴ・アイコンの頼み方のコツ、LB AI Prompt side bar からの入れ方をまとめました。
 - [Kling AIとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-kling.html): 動画生成AI「Kling AI」の特徴を、公式サイトで確かめた範囲でまとめました。文章・画像・参照から動画をつくる、Canvas で一か所にまとめる、といった特徴と、構図・光・動きの頼み方を、悪い例と良い例で紹介します。
+- [Runwayとは？特徴・できること・プロンプトのコツ【AI図鑑】](https://aipromptbar.liquid-block.com/blog/ai-zukan-runway.html): 動画生成AI「Runway」の特徴を、公式サイトで確かめた範囲でまとめました。動画・画像・音声を、ひとつの作業場でつくって編集する考え方と、カットのつなぎを意識した頼み方を、悪い例と良い例で紹介します。
 
 ## Blog (Japanese): 仕事術
 
